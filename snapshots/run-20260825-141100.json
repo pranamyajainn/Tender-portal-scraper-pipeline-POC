@@ -1,0 +1,3317 @@
+{
+ "schema": 1,
+ "mode": "live",
+ "settings_used": {
+  "min_value_inr": 0,
+  "min_days_to_close": 0,
+  "categories": [
+   "roads",
+   "water",
+   "buildings",
+   "pipelines",
+   "civil"
+  ],
+  "sources": [
+   "live_feed",
+   "closing_today"
+  ]
+ },
+ "run_seconds": 97,
+ "rows": [
+  {
+   "id": "944a2ea2b7b6",
+   "title": "Regarding supply of materials for construction of all works under VBGRAMG scheme 2026-27 GRAM PANCHAYT KERODI PS PAOTA",
+   "ref_no": "KERODI/2026-27/2781",
+   "closing": "31-Aug-2026 09:00 AM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 5
+  },
+  {
+   "id": "9b06c3e62bc8",
+   "title": "Construction of 33 kv ss building with boundary wall at Devipura bani",
+   "ref_no": "AVV2627WSOB00234",
+   "closing": "08-Sep-2026 11:00 AM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 13
+  },
+  {
+   "id": "616b66fd4bda",
+   "title": "Govt Upper Primary School Sakriya New Building Construction Work G P Varmandal P S Pratapgarh",
+   "ref_no": "NIT 02/2026-27 G P VARMANDAL",
+   "closing": "31-Aug-2026 11:00 AM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 5
+  },
+  {
+   "id": "c6124e59029a",
+   "title": "35 Major work at TAD Girls Ashram Hostel Rampuriya P.S. Suhagpura Distt- Pratapgarh",
+   "ref_no": "18/2026-27",
+   "closing": "03-Sep-2026 12:00 PM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 8
+  },
+  {
+   "id": "8bbbc7fc94d3",
+   "title": "C C Sadak With Nali Nirman Karya Ramnarayan Ke Makan Se Satyanarayan Ke Makan Ki Or Gothada Gram Panchayat Hansmahal  Panchayat Samiti Bassi Dist Jaipur",
+   "ref_no": "910",
+   "closing": "01-Sep-2026 02:00 PM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 6
+  },
+  {
+   "id": "4cc865771d30",
+   "title": "Renovation of builidng boundary wall approach road and other misc civil works at 33 kv ss Chhawasri and Bhatiwar",
+   "ref_no": "AVV2627WSOB00238",
+   "closing": "08-Sep-2026 11:00 AM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 13
+  },
+  {
+   "id": "cc4532ed44a6",
+   "title": "48 Major works of Girls Ashram Hostel at Kotda, P.S. Kotda, Dist. Udaipur (RAJ.)",
+   "ref_no": "18/2026-27",
+   "closing": "03-Sep-2026 12:00 PM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 8
+  },
+  {
+   "id": "2891e866e0be",
+   "title": "Pradhan Mantri Avas yojna me prototype Avas nirman Gp Sema",
+   "ref_no": "24201672",
+   "closing": "31-Aug-2026 06:00 PM",
+   "org_chain": "",
+   "source": "live feed",
+   "days_left": 5
+  },
+  {
+   "id": "ab8d19c1c509",
+   "title": "[Short term RFP for Procurement of IT Hardware for various departments] [F3.9(515)/RISL/Store/2026-27/ 2428][2026_RISL_583905_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "MD, RISL",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6ecc1b8162e7",
+   "title": "[Repairing and Comprehensive Annual Maintenance Contract of VRV Air conditioning of art gallery at CTCP Metro Station in JMRC] [JMRC/OS/EL/2026-27/NIB/013][2026_JMRC_583806_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "Jaipur Metro Rail Corporation Ltd.||MD-JMRC||Director(O and S)-JMRC",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "866560724a90",
+   "title": "[Rate contract for material and equipment supply in VB G RAM G and other scheme in panchayti raj  department  GP  PABNASAR     financial year 2026-27  P S fatehgarh] [gp/pabnasar/nivida/2026-27/121][2026_PRD_588843_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JAISALMER||BDO-FATEH GARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "14f1b9fefee5",
+   "title": "[Repair and maintenance at corporate office building of RSMML at Udaipur] [Contract 12][2026_RSMML_571145_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "RSMML||Corporate Office-Udaipur",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a71dbc3eac53",
+   "title": "[Supply of Anti-Smog Gun (14 nos) and Smog Tower (03 nos) in different ULBs of Rajasthan under Budget Announcement 2025-26] [11777][2026_DLB_568906_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "DLB",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2444c7438ca2",
+   "title": "[INVITING BID FOR SUPPLY OF STATIONARY FOR ELECTION OF PANCHAYATI RAJ AND NAGARIY NIKAY JAISALMER] [13/13-08-2026/Stationary/Elec][2026_DICJA_588784_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "DISTRICT COLLECTOR JAISALMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "216b72194d37",
+   "title": "[Supply delivery commissioning and related services of water tender 3000 liters capacity for fire brigade use with safety accessories as per bid document for ULBs.] [6345][2026_DLB_548779_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "DLB",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "9684021b720a",
+   "title": "[INVITING BID FOR SUPPLY OFELECTION MATERIAL FOR ELECTION OF PANCHAYATI RAJ AND NAGARIY NIKAY JAISALMER] [13/13-08-2026/Elec Material/Elec][2026_DICJA_588805_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "DISTRICT COLLECTOR JAISALMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b263b60ea14d",
+   "title": "[Materials and equipment supply for mgnrega/vbgramg other scheme for gp chajoli] [gp/chajoli/vbgramg/202627/02][2026_PRD_592274_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-NAGORE||BDO-JAYAL",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "44223e237bda",
+   "title": "[Hiring of One number Ambulance with drivers at Sonari Lignite Mines, RSMML, Barmer] [RSMM/CEU-Lig./BMR/26-27/27/37][2026_RSMML_579669_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "RSMML||SBU-PC-Lignite,Jaipur",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "bc8ab817db77",
+   "title": "[Interlocking Construction Work with Earth Filling from Government Girls School towards Pawan Prajapat House Bhojan] [SHORT TERM E-NIT NO 02/2026-27 GP BHOJAN][2026_PRD_592246_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-RAJGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "5be7836e1891",
+   "title": "[Procurement of IT Hardware for CMO and Application Software Development Cell (BSDC)] [F3.9(508)/RISL/STORE/2026-27/ 2518][2026_RISL_586597_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "MD, RISL",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e91a60e563ee",
+   "title": "[RFP for Procurement of Access Switch and IP Horn Loudspeaker with required licenses for Public Announcement System] [JDA-IT-07-2026-27][2026_JDAJP_579657_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 03:00 PM",
+   "org_chain": "Jaipur Development Authority||Secretary||Addl. Commissioner - Admin.||System Analyst",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "10c049eb1561",
+   "title": "[Aanganbari kendra fourth me char diwari may main gate nirman karya 15 LKS] [07/2026-27/Gram Panchayat Dhaba jhalar me 3 work as rule 181][2026_PRD_591001_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-SURATGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "ed84cf5fe681",
+   "title": "[Interloking sadak nirman sahabram ke ghar se om beniwal ke ghar se hote huye pakki sadak Govindsar] [05/2026-27/Interloking sadak nirman sahabram ke ghar se om beniwal ke ghar se hote huye pakki sadak][2026_PRD_590983_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHARATPUR||BDO-UCHAIN",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6582377cac56",
+   "title": "[Rajkiy uchh madhayamik vidhalaya nirwana me 2 room may baramda nirman karya] [05/2026-27/Gram panchayat nirwana work as 181][2026_PRD_590046_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-SURATGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f4bad429d07f",
+   "title": "[retender no 02 matilirathan] [material supply tender for 4 gps in ps sgnr][2026_PRD_587226_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-GANGANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4c763b68c241",
+   "title": "[retender no 02 9 ml] [material supply tender for 4 gps in ps sgnr][2026_PRD_587226_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-GANGANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "58a47c588057",
+   "title": "[Regarding installation of 200 watt LED light at the public square located near Dukh Bhanjan Tekri Balaji Temple on Kila Road Gol Nadi in Ward No. 85] [JoDA/Nit-11/MLA-LAD/2026-27][2026_JDAJO_589753_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Jodhpur Development Authority",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1f4e3aaa5d70",
+   "title": "[retender no 02 ganeshgadh] [material supply tender for 4 gps in ps sgnr][2026_PRD_587226_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-GANGANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2e31455b1a66",
+   "title": "[ELECTRIC WORK UNDER TN-211] [JPD/ZCE(JZ)/TN-211][2026_JVVNL_588108_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "JVVNL - CMD||CE(O and M), Jaipur||SE-JCC||XEn",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "36ae0e7b8121",
+   "title": "[Aanganbari kendra nirman amarpura GP rajiyasar statiion] [05/2026-27/Aanganbari kendra nirman amarpura GP rajiyasar statiion][2026_PRD_591495_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-GHARHASANA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "215c84a4b21b",
+   "title": "[retender no 02 rohidawali] [material supply tender for 4 gps in ps sgnr][2026_PRD_587226_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-GANGANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "234df0766859",
+   "title": "[Restructuring / repair of Protected Structures Poly Roof Net Houses,  Insect Net Houses, etc for Horticulture at COE Bassi, Jaipur] [ROCL/30.07.26-27/1121-26][2026_ROCL_579994_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "RAJASTHAN OLIVE CULTIVATION LIMITED||CHIEF OPERATION OFFICER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0fa79f577afd",
+   "title": "[ELECTRIC WORK UNDER TN-210] [JPD/ZCE(JZ)/TN-210][2026_JVVNL_587870_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 04:00 PM",
+   "org_chain": "JVVNL - CMD||CE(O and M), Jaipur||SE-JCC||XEn",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1f5adc2a098e",
+   "title": "[cc interloking nirman karay jagmohan ke ghar se shamshan ghat ki or gazipur] [05/2026-27 CC interloking work GP Gazipur][2026_PRD_590525_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2222af935c7b",
+   "title": "[aankli vale nale par puliya nirman kary] [sarthuna/2][2026_PRD_590959_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- DUNGARPUR||BDO- SIMALAWARA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2ed819a13e79",
+   "title": "[Execution of deposit works, including the Supply, Erection, Installation, Testing, and Commissioning of materials/equipment under Kota circle on turnkey basis against TW/TN-631] [TW/TN-631][2026_JVVNL_583256_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "JVVNL - CMD||Dy. CE(RDPPC)||SE-TW",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a514a21d19c0",
+   "title": "[cc interloking nirman karay apurn sadak se banesingh ke ghar ki or gazipur ] [03/2026-27 CC interloking work GP Gazipur][2026_PRD_590518_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "089c088fc880",
+   "title": "[Work including garbage collection and separation from every house (residential and commercial), road and drain cleaning, and cleaning of community sanitation complex in all the villages of Gram Panchayat nangaljhamarwada] [03/227-230/2026-27/nangal jhamarwada][2026_PRD_590515_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-BAIJUPADA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8b9507546199",
+   "title": "[SBM TENDER 2026-27 GP GALTHANI] [SBM TENDER 2026-27 GP GALTHANI][2026_PRD_590052_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-PALI||BDO-SUMERPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "70f8ddcb7e0f",
+   "title": "[SITC OF TRANSFORMER IN NAGAR NIGAM OFFICE.] [Nit (Transformer/2026-27) Municipal Corporation, Bharatpur][2026_DLB_591824_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "DLB||Dy.DR-Jaipur||Commissioner-Bhartpur",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6685bdc06475",
+   "title": "[cc interloking nirman karay banesingh ke ghar se mansingh ke ghar ki or gazipur] [04/2026-27 CC interloking work GP Gazipur][2026_PRD_590523_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3a7b91b9ce3b",
+   "title": "[cc interloking nirman karay hindon road se madan ke ghar ki or gazipur] [02/2026-27 CC interloking work GP Gazipur][2026_PRD_590514_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d81427bbbaaf",
+   "title": "[SBM TENDER 2026-27 GP NOVI] [SBM TENDER 2026-27 GP NOVI][2026_PRD_590133_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-PALI||BDO-SUMERPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "bad613629275",
+   "title": "[Interloking Int kharanja Nirman kary may nali atarsingh ke ghar se yadram ke ghar ki or jatwalai gram panchayat Govindpura] [NIT_06_GOVINDPURA_ATAR _2026][2026_PRD_590823_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHARATPUR||BDO-BAIR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3c9c60b6f67b",
+   "title": "[HANDPUMP AND TUBEWELL E NIVIDA] [HANDPUMP AND TUBEWELL E NIVIDA][2026_PRD_589645_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-JAWAJA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a9a239e19737",
+   "title": "[Supply of X-Ray machine 500 MA and D R System,  Chief Medical and Health Officer Bharatpur] [NIT 307 CM and HO Bharatpur][2026_MEDIC_588623_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Medical and Health||Director (F.W.) Medical Health and Family Welfare Services",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "db8935ca3a1a",
+   "title": "[CONSTRUCTION OF CCT, DSMP,  DCCT, PT, ECD and MPT] [NIT 40/2026-27 SE and PM ][2026_WDSC_582782_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)||Executive Engineer (LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d01d3be4552f",
+   "title": "[GRAM SEVA SAHAKARI SAMITI KAN SINGH KI SID KI CHAR DIWARI AND PRAVESH DWAR MAY GATE NIRMAN KARYA] [66/18-08-2026kasid][2026_PRD_590879_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 05:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-BAAP",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a7d0cb0b7a86",
+   "title": "[GRAM PANCHAYAT AALWADA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [05][2026_PRD_589028_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "90cf96283eb2",
+   "title": "[Work of laying pipeline for rainwater drainage from Madawas Chauraha towards Hansrajs house  Kohina] [kohina 67-71][2026_PRD_589010_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-TARANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "fe2626a92d06",
+   "title": "[GRAM PANCHAYAT MENGALWA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [05][2026_PRD_589045_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e76ff8ecec54",
+   "title": "[SUPPLY OF CONSTRUCTION MATERIAL AND PROVIDING EQUIPMENT FOR VARIOUS SCHEMES AT GRAM PANCHAYAT BIBALSAR PS JALORE] [NIT REF NO 2026-27/135 DT 14/08/2026 GP BIBALSAR][2026_PRD_589069_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- JALORE",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1d1f88eface9",
+   "title": "[Construction of Drain work at Loharwada Kanwat] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8c92c6c0e34f",
+   "title": "[Construction of Gravel Road from Gopal Ji ke Khet to Shivram-Birbal ke Khet Tak Pratappura GP Piploda Ka Bas] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "131d31473570",
+   "title": "[Construction of CC Interlock Block from House of Debu Ram Saini to House of Jagdish Saini Bed Ki Dhani G.P. Jugalpura] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1fd0dd0d1b50",
+   "title": "[Leveling of Play Ground and Construction of Track work at Ramtalai Kotri Luharwas] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "eefebe2d358b",
+   "title": "[Construction of Library Hall in Balwar (Piploda Ka Bas) Khandela, Sikar] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_5]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "9eccce2152cf",
+   "title": "[Rate Contract for Repairing and Rejuvenation of Starter and Panal Board under Sub Dn. Sri Dungargarh - II] [EE/PHED/D2/2026-27/69][2026_PHCJA_589677_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e62bd8155a90",
+   "title": "[Rate Contract for Cleaning of OHSR  under Sub Dn. Sri Dungargarh - II] [EE/PHED/D2/2026-27/71][2026_PHCJA_589705_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "bd20569eee61",
+   "title": "[SARVJANIK SHAMSHAN ME INTERLOKING NIRMAN KARYA KITHOOR] [GP KITHOOR][2026_PRD_589759_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-KISHANGARHWAS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6883acb7536e",
+   "title": "[MATERIAL SUPPLY TENDER FOR NAREGA AND OTHER SCHEME WORK GP BABELI 2026-27] [37/89/2026-27 (BABELI)][2026_PRD_589785_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-RAINI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "5db8016ff2cd",
+   "title": "[Rate Contract for Cutting, Welding, Threading at various UWSS Sri Dungargarh under Sub DN. Sri Dungargarh - I] [EE/PHED/D2/2026-27/72][2026_PHCJA_589764_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4aa3158a52e2",
+   "title": "[Work Tender Inviting for Work Prototype Aawas nirman kary Panchayat Samiti Parisar Bhinai] [Work Tender/2026-27-PSB (Prototype Aawas)][2026_PRD_589864_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-BHINAI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2aea7c2b4b00",
+   "title": "[Rate Contract for Works including garbage collection and segregation from household and commercial establishments, road and drain cleaning and cleaning of community sanitary complex at Revenue Villages of Gram Panchayat dorda] [12][2026_PRD_590125_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO-JASWANTPURA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4e1707c64122",
+   "title": "[GRAM PANCHAYAT BABELI KE SAMAST GRAMO ME SAF SAFAI EVAM KACHARA SANGRAHAN KARYA 2026-27] [36/88/2026-27 (BABELI)][2026_PRD_590123_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-RAINI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "09d8ccfdb419",
+   "title": "[47-50/18-08-2026/40PS] [47-50/18-08-2026/40PS][2026_PRD_590248_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-RAISINGHNAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e02ce049ad1e",
+   "title": "[TUBWELL NIRMAN KARYA KHASRA SHANKYA 382 GRAM SANWALODA LADKHANI GP SANDALODA DHAYALAN] [Sanwaloda dhayalan 05][2026_PRD_590237_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-SIKAR||BDO-DHOD",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "ef3ff55d2f39",
+   "title": "[Likmoji ka Bera ke pass sarvjanik vachanalay, shauchalay ve Tanka Nirman] [GP NARWA/2026-27/10-12][2026_PRD_590290_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-KERU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0809c5caa867",
+   "title": "[Bhomiya ji ke Sthan ke pass sarvjanik pyau ve Tanka Nirman] [GP NARWA/2026-27/10-12][2026_PRD_590290_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-KERU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "99b07e6f23fe",
+   "title": "[Yadram ke makan se Kumhar Mohalle ke Gatte ki or Interlocking may Nali Nirman Karya] [GP181KOHRANA57/17-08-2026][2026_PRD_590417_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-BEHROR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "dd3946415daf",
+   "title": "[SITC of DG sets  work in construction of ITI Building at Sarada District Udaipur .] [RSRDCC NIT 328/2026-27 Dated 18.08.2026 Sl No. 03][2026_RSRDC_590466_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSRDCC-GM",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d5e158f65096",
+   "title": "[Beru ke pass Se DI pipe se Jalaram ki Dhani Tak Dl pipe line Karya] [GP NARWA/2026-27/10-12][2026_PRD_590290_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-KERU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3c148d78a205",
+   "title": "[NIT1-7/WORK NO.1] [1-7/01/2026-27][2026_DLB_590345_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Bikaner||EO-Deshnok",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "80c97970fd12",
+   "title": "[Melba/87] [Melba/87][2026_PRD_590372_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-DHAWA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "7002090a96ec",
+   "title": "[ATAL GYAN KENDRA NIRMAN KARY] [NIT 02 GP M.NAGAR][2026_PRD_590355_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-SIROHI||BDO-SIROHI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c867c6bc63a4",
+   "title": "[SITC of DG sets  work in construction of ITI Building at Khamnor District Udaipur .      ] [RSRDCC NIT 328/2026-27 Dated 18.08.2026 Sl No. 02][2026_RSRDC_590430_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSRDCC-GM",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "12c744bb8765",
+   "title": "[gp rajiyasar mitha 37-42 date 18-08-2026] [gp rajiyasar mitha 37-42 date 18-08-2026][2026_PRD_590442_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-SUJANGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8f5405991864",
+   "title": "[Providing Services Consultant Civil and steno at National Health Mission, Headquarters, Engineering Wing, Jaipur] [NIT 42 2026-27 Div Jaipur 1][2026_MEDIC_590551_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Medical and Health||Director (F.W.) Medical Health and Family Welfare Services",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "aa3f7beda45f",
+   "title": "[Selection of agency for providing manpower to collect user fee at tollplazas situated on Lalsot-Kota Road developed by RIDCOR in Rajasthan] [NIT263][2026_RIDCO_590581_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RIDCOR Ltd.||Chief Executive||Vice Persident",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "80085d101534",
+   "title": "[saf safai karya gram panchayat harsana] [87/18.08.2026][2026_PRD_590604_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-LAXMANGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "29c023c9fef5",
+   "title": "[Surja Ram Jaani ke Ghar Se mukhya Sadak Tak karanja Sadak Nirman Karya] [GP PALRI MANGLIYA/2026-27/41][2026_PRD_590635_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-KERU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c40dc63f935b",
+   "title": "[saf safai karya gram panchayat shadka] [86/29.07.2026][2026_PRD_590666_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-LAXMANGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "15e5e20f2f7a",
+   "title": "[Sampark sadak nirman karya ward number 6 se main road ki aur fatan  khan ke vas tak chatrel] [06/2026-27 GP CHATREL][2026_PRD_590747_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JAISALMER||BDO-JAISALMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6a422e188eae",
+   "title": "[Nirman Samgari ki  Apurti gram panchayat dawa] [3][2026_PRD_590856_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BIKANER||BDO-PANCHU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8e5d9b671a48",
+   "title": "[CONSTRUCTION AND REPAIR OF A CC ROAD FROM NEAR FIVE STAR GARDEN TO THE JAIL ON RAIPUR ROAD] [E-NIVIDA SUCHNA NPG/2026-27/2046 DT 19-08-2026 NP GANGAPUR][2026_DLB_590870_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f3e2a3871630",
+   "title": "[INSTALLATION OF LIGHT POLES AND DEVELOPMENT OF GREENERY ON THE ROAD DIVIDER FROM COURT CHORAHA TO MEEL GATE VIA RAIPUR ROAD] [E-NIVIDA SUCHNA NPG/2026-27/2046 DT 19-08-2026 NP GANGAPUR][2026_DLB_590870_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "91028e36a60b",
+   "title": "[Construction of Rain Water Harvesting System and Water Supply Arrangement for various Building at District Hospital, Bundi (Rajasthan)   ] [RSRDCC NIT 328/2026-27 Dated 18.08.2026 Sl No. 01][2026_RSRDC_590944_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSRDCC-GM",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "816370dc69e2",
+   "title": "[Electrification work in Construction of two Class room and Boundary wall work at govt.Primary School Naharpur at Malakhera, Distt. Alwar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_11]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0a1b26727f3e",
+   "title": "[Electric Repair and maintenance work in Court complex Pilani at Distt. Jhunjhunu] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_6]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c549868f8735",
+   "title": "[Electric Repair and maintenance work in Record Room and Court Complex Neemkathana at Distt. Sikar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_7]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d98994d49dec",
+   "title": "[Electric Repair and maintenance work in Court Complex Chirawa at Distt. Jhunjhunu] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a063caf4ebb2",
+   "title": "[Electrification work in Construction of one Class room at govt. Uchh Prathamik Vidyalya Kyara Thanagazi, Distt. Alwar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_26]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d4d142ecf1aa",
+   "title": "[INSTALLATION OF STREETLIGHTS LAYING OF PAVER BLOCKS AND BEAUTIFICATION WORK ON THE MAIN ROAD STRETCHING FROM THE PETROL PUMP TO THE MUNICIPAL COUNCIL OFFICE IN WARD NO 15] [E-NIVIDA SUCHAN 993 DT 19-08-2026 NP HAMIRGARH][2026_DLB_591065_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a5ea7755beed",
+   "title": "[Electrification work in Construction of one Class room at govt. Uchh Madhymik Vidyalya Silibawdi Thanagazi, Distt. Alwar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_22]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "88ba6f7efbaf",
+   "title": "[Electrification work in Construction of Liabrary at Govt. Manda Balika Hostel Nagar Palika Thanagazi, Distt. Alwar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_25]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "db4dace763ab",
+   "title": "[NH 52 ke pass shmashan Bhumi me Ten  set Nirman Char Diwari Nirman C.C block Nirman Karya Bhopatpura Gram Panchayat MalaKali] [139][2026_PRD_591046_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-SIKAR||BDO-KHANDELA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0732d76e68d9",
+   "title": "[Electrification work in Construction of two Class room and Khel Medan at Jhiri,Thanagazi, Distt. Alwar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_23]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c641f0290627",
+   "title": "[CONSTRUCTION OF A COMMUNITY HALL FOR PUBLIC EVENTS WITHIN THE MUNICIPAL AREA.] [E-NIVIDA SUCHAN 993 DT 19-08-2026 NP HAMIRGARH][2026_DLB_591065_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d3a068826a11",
+   "title": "[CONSTRUCTION OF A PUBLIC CONVENIENCE COMPLEX AND TOILETS FOR PUBLIC USE NEAR THE MAIN MARKET AND BUS STAND] [E-NIVIDA SUCHAN 993 DT 19-08-2026 NP HAMIRGARH][2026_DLB_591065_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "efc5d0f49422",
+   "title": "[CONSTRUCTION OF CC ROADS AND DRAINS IN WARD NO. 19 MUNPURA AND BAWARIYON KI JHOPDIYAN] [E-NIVIDA SUCHAN 993 DT 19-08-2026 NP HAMIRGARH][2026_DLB_591065_5]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "ec2fe5e4ffd0",
+   "title": "[Electrification Work at Suraj Kund Scheme Pushkar, Ajmer.] [NIT 20/2026-27 (1)][2026_ADA_579182_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "AJMER DEVELOPMENT AUTHORITY||SECRETARY",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f9c507915ba5",
+   "title": "[Supply and Fixing of Ferro Cover West Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_18]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "da5088c83e30",
+   "title": "[Repair work of Urban PHC -2 Building, Civil Line, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_21]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "cc974d24c44c",
+   "title": "[Construction of CC Road at 7 Z, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_25]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "93f94dfb53e5",
+   "title": "[Rate Contract of various work at various places, Sri Ganganagar. (West Side of Suratgarh Road) ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591448_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1512b4f4e273",
+   "title": "[Providing and Laying work of RCC box culvert at Suratgarh-Padampur Byapss Road, SGNR] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_23]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4fc9c3ff0477",
+   "title": "[Basket Ball and other work in Maharaja Ganga Singh, Stadium, Sri Ganganagar. ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_24]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "99eb3b80ae44",
+   "title": "[Rate Contract of Repair of Road work due to Gas Pipe line work at West Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591448_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4f549bc6d97a",
+   "title": "[Dome construction work Govt sr sec school Tulsiyo ka namla GP Kherad  panchayat samiti salumbar] [ps/84][2026_PRD_591631_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-UDAIPUR||BDO-SALUMBAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "13c2b486004c",
+   "title": "[Dome construction work Govt sr sec school Dangiwada GP Dangiwada  panchayat samiti salumbar] [ps/85][2026_PRD_591643_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-UDAIPUR||BDO-SALUMBAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3a8e1af08bc6",
+   "title": "[Plantation work from Palsana to Surera via Govati Aloda Dhingpur Pachar Khachariyawas Kuli Karad MDR-171 (Ramjipura Chainpura)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_23]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "910bfdf5e9a7",
+   "title": "[Plantation work from Kuchaman to Shrimadhopur via Chitawa, Danta, Reengas (SH-113) (Bay)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_24]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "5dd570869652",
+   "title": "[Strengthening and Widening Work of NH-08 (Antela) District Jaipur to Garhtaknet Kanwat Khandela Goriyan Jeenmata Khachariyawas Kalyanpura SH-8A Upto Distt. Border Km. 77/0 to 103/0 (Risk and Cost)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_25]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0c862fc757ea",
+   "title": "[Construction and Commissioining of 5 Nos New Handpumps at Various Locations of Tehsil Newai, MLA Constituency Newai-Peeplu, BA 2026-27] [EE PHED DIV MALPURA 92/2026-27][2026_PHCJA_589833_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Ajmer||SE, Bisalpur Project Cr. Ajmer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8e160610fc8b",
+   "title": "[Construction of Soak Pits in the Abadi Area of Chak 5 RM and 1 AS.] [9/2026-27/Construction of Soak Pits in the Abadi Area of Chak 5 RM and 1 AS.][2026_PRD_589996_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-SURATGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "550dc17e55bf",
+   "title": "[Construction of Interlocking Road from Damar Road towards Abadi Land Johad, Chak 5 RM, Raghunathpura..] [08/2026-27/Construction of Interlocking Road from Damar Road towards Abadi Land Johad, Chak 5 RM, Ra][2026_PRD_590001_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-SURATGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "367af1516977",
+   "title": "[Project Management Consultancy Services for High and Medium Criticality Structural Repair and Rehabilitation works at Rajasthan High Court Building, Jodhpur] [RSRDC NIT 331/2026-27 (Sl-1)][2026_RSRDC_590486_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSRDCC-GM",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0962a6a72a0e",
+   "title": "[Providing of Man Power (Mali and Helper etc.) as per required] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_9]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e859ec0bd12d",
+   "title": "[Providing and Laying of RCC box culvert at various places, East Side of Suratgarh Road SGNR] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_10]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b0eaea56607c",
+   "title": "[Supply order of Submersible Cable for Distt. Dn. II, Bikaner] [EE/PHED/D2/2026-27/74][2026_PHCJA_589775_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e81f2c5a41ab",
+   "title": "[Strengthing, Upgradation of Header, Pipeline at various villages under Sub Dn. Sri Dungargarh - IStrengthing, Upgradation of Header, Pipeline at various villages under Sub Dn. Sri Dungargarh - I] [EE/PHED/D2/2026-27/73][2026_PHCJA_589771_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "aae3c15adaed",
+   "title": "[OPERATION AND MAINTENANCE OF TUBEWELL, PUMPHOUSE   AND VALVE NAPASAR UDASAR PHASE I, UNDER JEN SEC. NAPASAR UNDER SUB DIV. DESHNOK] [EE/PHED/D2/2026-27/66][2026_PHCJA_589608_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a4cdd4a7d601",
+   "title": "[Construction/Repair of drain at various places, West side of Suratgarh Road, Sri Ganganagar.  ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_14]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "70a8eea07ff7",
+   "title": "[Supply of Street Light and Electric Material, West side of Suratgarh Road, Sri Ganganagar.  ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_15]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "250e263de980",
+   "title": "[Developments of Parks at various places, West side of Suratgarh Road, Sri Ganganagar.  ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_16]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "627c8ceeec59",
+   "title": "[Construction of CC Road from Padampur Road to Green Velly Colony, Sri Ganganagar] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_20]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "66a2c81f1c88",
+   "title": "[i.l.sadak nirman karya kasam ki dukan se nura ke ghar ki or mukandbas] [243/19-08-2026][2026_PRD_591492_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-RAMGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4d0da8882520",
+   "title": "[Day to Day Repair and Maintenance works in Rajasthan High Court Bench Jaipur (sanction work)  (Minor Joinery work )] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4932df91c398",
+   "title": "[Providing Fitter Grade 1 in Various Type Qtr.  Under sub dn. Gandhi Nagar I and Section III Jaipur (Job No.-26/SE City/CD-III/2216-Mtc Rep/08/2026-27)] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_9]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c094314d2ca0",
+   "title": "[Joinery repair work in Qtr NO II-42 Under Sub Dn Gandhi Nagar IV Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "9ad6df9fe140",
+   "title": "[Civil repair work in Qtr No V-104 Under Sub Dn Gandhi Nagar I, Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "23e0c6b7d5ce",
+   "title": "[Day to Day Repair and Maintenance works in Jyoti Nagar IV and V type Staff Qtrs Jaipur (sanction work) (Civil work)] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_11]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "733fe60b27e2",
+   "title": "[Civil repair work in Qtr No II-30   Under Sub Dn Gandhi Nagar IV, Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3227e9b7a561",
+   "title": "[Sanitary repair work in Qtr No B-5 Under Sub Dn Gandhi Nagar IV Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_13]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "545a9d9784ba",
+   "title": "[Sanitary repair work in Qtr No M-30 Under Sub Dn Gandhi Nagar I, Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_5]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "307e454f73b3",
+   "title": "[Maintenance work for Built with Public Partipation Matushree Kamla Goyanka Town Hall at Churu (E/W)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6fc6122bbd0a",
+   "title": "[Urgent repaire and maintenance work at collectorate bikaner (E/W)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_6]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3532bf58eeac",
+   "title": "[Electrical work for the expansion of the Regional laboratory PWD Bikaner (Air Condition)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_12]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2dd2bf657a3d",
+   "title": "[SITC  OF SOLAR POWER PLANT KARNI KANYA HOSTEL  LALGARH (Electrical work)  ] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_7]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f7e0c3f456af",
+   "title": "[Barricading work for Janmashtami Mahotsav and Various other occasions under Jurisdiction of Sub Dn. Vidhayakpuri, Jaipur.] [ST NIT No. 33 of 2026-27 City Dn.-I, Jaipur][2026_CEPWD_591764_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "9f1d73b0892c",
+   "title": "[E F work in Residential Govt.  Quarter IIIrd and IVth at Bikaner (EW)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_14]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c67a765ee003",
+   "title": "[Labour work at various building at bikaner (EW)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b4c330cb91c2",
+   "title": "[Electrical work for the expansion of the Regional laboratory PWD Bikaner (EW)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_11]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "881756db64a8",
+   "title": "[E/F work in Residential Govt.  Quarter IIIrd and IVth at Bikaner (EW)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_13]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c02d9118e903",
+   "title": "[PACKAGE NO-09/2026-27_POOGAL] [PACKAGE NO-09/2026-27_POOGAL][2026_WDSC_584022_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "339b0e75b917",
+   "title": "[PACKAGE NO-10/2026-27_POOGAL] [PACKAGE NO-10/2026-27_POOGAL][2026_WDSC_584035_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "84eba1e9acd2",
+   "title": "[PACKAGE NO-11/2026-27_POOGAL] [PACKAGE NO-11/2026-27_POOGAL][2026_WDSC_584069_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f947768dbd4c",
+   "title": "[DISABLITY SCOTTY WITH KIT SUPPLY TENDER] [23944786][2026_SJED_585792_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Social Justice and Empowerment Deptt.(RREIS)||Commissioner-SJED",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f6bea3feb353",
+   "title": "[MATERIAL SUPPLY IN GRAM PANCHAYAT SANWALODA DHAYALAN  PS DHOD FOR MGNREGA AND OTHER SCHEME IN FINANCIAL YEAR 2026-27] [sanwaloda purohitan 04][2026_PRD_585799_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-SIKAR||BDO-DHOD",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1a53744b41fb",
+   "title": "[ambedkar bhawan me haal nirman karya buddh viihar colony] [51/10-08-2026][2026_PRD_586464_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-RAMGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "53cf6e6e4510",
+   "title": "[PS Bijoliya Ke Adhinasth Gram Panchayat Bijoliya Khurd Me FY 2026-27 31.03.2027 Tak Ke Liye Ghar Evam Vyavasayik Pratishthano Se Kachra Sangrahan Evam Prathakkaran, Nali Safai Karya] [ZBL2627WSOB01448][2026_PRD_586751_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHILWARA||BDO-BIJOLIYA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "329bdbc17822",
+   "title": "[PS Bijoliya Ke Adhinasth Gram Panchayat Aaroli Me FY 2026-27 31.03.2027 Tak Ke Liye Ghar Evam Vyavasayik Pratishthano Se Kachra Sangrahan Evam Prathakkaran, Nali Safai Karya] [ZBL2627WSOB01447][2026_PRD_586739_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHILWARA||BDO-BIJOLIYA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e0256a9f45f6",
+   "title": "[PS Bijoliya Ke Adhinasth Gram Panchayat Tilsawa Me FY 2026-27 31.03.2027 Tak Ke Liye Ghar Evam Vyavasayik Pratishthano Se Kachra Sangrahan Evam Prathakkaran, Nali Safai Karya] [ZBL2627WSOB01449][2026_PRD_586764_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHILWARA||BDO-BIJOLIYA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3a114aacc23e",
+   "title": "[ Mudiyar to Kaloni Km 0/0 to 2/00] [EE PWD DIV. SHAHABAD NITNO-10/2026-27][2026_CEPWD_587559_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - KOTA||SE-BUNDI||EE-BUNDI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e1b91ef3070c",
+   "title": "[Repairing and Testing of failed Damaged 3 phase distribution Transformer of assorted rating up to 630 KVA Under Distt Circle Jodhpur] [SE/PHED/Distt. Cr./JU/31/2026-27   ][2026_PHCJO_587106_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED - C.E. (Project),Jodhpur||ACE Region ,Jodhpur||SE Distt. Cr.Jodhpur||EE,Distt Rural Dn-II Jodhpur",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "cb63f7fc0c09",
+   "title": "[Const. of Onion Processing Unit Under Panch Gaurav Scheme at Kishangarh Bass Distt Khairthal-Tijara Only Civil Work (Tin Shed Structure).] [RSAMB/Alwar/NIT-10/2026-27][2026_RSAMB_587460_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSAMB||ACE - Zone I||S.E. - Circle Jaipur||Ex.En. - Alwar",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "663e9c7d8764",
+   "title": "[Repair and Maintenance work at Rural SE Office Jodhpur ] [NIT No 14 of 2026-27][2026_CEPWD_588508_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8c7ee959c424",
+   "title": "[Survey of Bhadasiya over bridge to Mata ka than Road] [NIT No 14 of 2026-27][2026_CEPWD_588508_10]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "77eb2c58402c",
+   "title": "[Repair and Maintenance Work at Treasury Jodhpur Rural, Jodhpur ] [NIT No 14 of 2026-27][2026_CEPWD_588508_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "24fd423add30",
+   "title": "[Construction of water tank for new room at Circuit House, Jodhpur ] [NIT No 14 of 2026-27][2026_CEPWD_588508_5]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a8be21706eea",
+   "title": "[Steel Railing and Other Work at Collectorate Campus, Jodhpur ] [NIT No 14 of 2026-27][2026_CEPWD_588508_6]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "af1fce026793",
+   "title": "[Misc. Repair Work at D.J. Metro, Jodhpur] [NIT No 14 of 2026-27][2026_CEPWD_588508_7]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "535dbfce76c3",
+   "title": "[Rate Contract of Printing work for Two Year in JDA] [JDA/G. Store/12/2026-27][2026_JDAJP_588986_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Jaipur Development Authority||Secretary||Addl. Commissioner - Admin.||Dy. Commissioner - Store",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b03311127823",
+   "title": "[GRAM PANCHAYAT  SANFADA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [04][2026_PRD_589017_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b925d086835f",
+   "title": "[GRAM PANCHAYAT DETAKALLA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [03][2026_PRD_589038_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "14cbfe44f661",
+   "title": "[One Year Rate Contract for Furniture Item in JDA, Jaipur] [JDA/G. Store/11/2026-27][2026_JDAJP_588950_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Jaipur Development Authority||Secretary||Addl. Commissioner - Admin.||Dy. Commissioner - Store",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "960ec873bfd5",
+   "title": "[Plantation work from Kuchaman to Shrimadhopur via Chitawa, Danta, Ringas (SH-113) (Maganpura)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_18]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "f30bdefd3baf",
+   "title": "[Plantation work on both sides of Sikar Dhod Losal Road (SH-37B) Gram Panchayat Kasli (Km 133/0 to 139/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_9]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "cac356a63e6a",
+   "title": "[Plantation work on both sides of Bhadadhar to Jeenmata Ji (SH-83) via Phagalwa-Dugoli-Nagwa-Dhani Sawaipura (MDR-415) Gram Panchayat Nagwa (Km 33/0 to 36/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_10]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "bbc5a8fce991",
+   "title": "[Plantation work on both sides of Sarwadi Dhod Losal road (SH-87) Gram Panchayat Bosana (Km 172/0 to 174/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_11]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a3da0faa893d",
+   "title": "[Plantation work on both sides of Sikar Palwas Dugoli Binjasi Shahpura Didwana road (MDR-181) Gram Panchayat Fatehpura (Km 28/0 to 30/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_12]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "44f681914cab",
+   "title": "[Plantation work on both sides of Sikar-Palwas-Dugoli-Binjasi Shahpura Didwana road (MDR-181) Gram Panchayat Dugoli (Km 12/0 to 16/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_13]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b90782114ffc",
+   "title": "[Plantation work on both sides of Sikar Palwas Dugoli Binjasi Shahpura-Didwana road (MDR-181) Gram Panchayat Kanwarpura (Km 8/0 to 10/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_14]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4340bae7f02f",
+   "title": "[Plantation work on both sides of Sikar Dhod Losal Road (SH-37B) Gram Panchayat Bosana (Km 151/0 to 153/0)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_15]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "579763e2bdae",
+   "title": "[307-310/18-08-2026/73RB] [307-310/18-08-2026/73RB][2026_PRD_590192_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-RAISINGHNAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "87f4df4e014b",
+   "title": "[CC SADAK INTERLOKING NIRMAN KARYA JADU KA BAS HANDPUMP SE VISHRAM MEENA KE MAKAAN KI OR KALI PAHADI] [78][2026_PRD_590329_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-RAJGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b4ebd50c3a45",
+   "title": "[Providing  Fitter Grade I in Various type Qtrs  Under Sub Dn Gandhi Nagar IV Jaipur. (Job No.-59/SE City/CD-III/2216-Mtc Rep/09/2026-27)] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_10]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "276a655ea842",
+   "title": "[Various  work in Court Room No 26 and 27 (Old Building) at Rajasthan High Court Jaipur (Painting work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_12]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "7aa303814c6c",
+   "title": "[Remaining work for Construction of CC and BT road from Ram Bhawan to Bharat Hospital  ] [NIT No 12 of 2026-27 of EE PWD City Dn Ajmer ][2026_CEPWD_582048_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3f41d26776a0",
+   "title": "[Various repair and Maintenance work in Abkari Thana Sanganer, Jaipur (Painting work) (Sanction work) ] [NIT 30/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591591_5]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "76dd6ca27b5a",
+   "title": "[Patch work at East Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b7a0ece0c851",
+   "title": "[Patch work at West side of Suratgarh Road, Sri Ganganagar.  ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_11]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "9bbf0a0b3113",
+   "title": "[Repair of Road work due to Gas Pipe line work at East Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591448_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3a70da4d8eea",
+   "title": "[Various  work in Court Room No 26 and 27 (Old Building) at Rajasthan High Court Jaipur (Sanitary work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_14]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "41d01ed4b2ff",
+   "title": "[Maintenance work of Boundary wall at Balsamand Lake Road, Jodhpur] [NIT No 14 of 2026-27][2026_CEPWD_588508_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d2ef53cdbe32",
+   "title": "[Roof Maintenance work of District Special Branch office at Jodhpur Commissionerate, Jodhpur] [NIT No 14 of 2026-27][2026_CEPWD_588508_9]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3b53b0880fd1",
+   "title": "[ Work Tender Inviting for Work BHINAI MAIN LAXMINARAYAN MANDIR KE PASS KHULA VISHRANTI GRAH (2026-27/5101)] [Work Tender/2026-27-Bhinai ][2026_PRD_588839_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-BHINAI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e3047b9bab0c",
+   "title": "[Work Tender Inviting for Work PADANGA SAHAKARI SAMITI DEVNARAYAN MANDIR KE PASS KHULA VISHRANTI GRAH NIRMAN (2026-27/5551)] [Work Tender/2026-27-Padanga (Sahkari Samiti)][2026_PRD_588857_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-BHINAI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "66e945e3aac5",
+   "title": "[Work Tender Inviting for Work GRAM KHAYADA MAIN BAWADI JIRNODHAR KARY (2025-26/197070)] [Work Tender/2026-27-Khayada (Bubkiya)][2026_PRD_588851_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-BHINAI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "90a42e9bf405",
+   "title": "[Repair and Maintenance work at Shakar Bhawan at Jodhpur ] [NIT No 14 of 2026-27][2026_CEPWD_588508_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8f8c86167e20",
+   "title": "[Paota Choraha to Circuit House via Raikabagh Over Bridge ] [NIT No 14 of 2026-27][2026_CEPWD_588508_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-JODHPUR-I||SE-CITY-JODHPUR||EE-CITY JODHPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e005a9b1628f",
+   "title": "[Work Tender Inviting for Work GRAM PADANGA MAIN SHRI BABA RAMDEV MELA MAIDAN MAIN SARWJNIK RANGMANCH KA NIRMAN (2026-27/10143)] [Work Tender/2026-27-Padanga (Baba Ramdev)][2026_PRD_588867_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-BHINAI",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c41fa39ecb36",
+   "title": "[COLLECTION OF WASTE FROM HOME AND BUSSINES UNIT, CLEANING OF ROADS AND SEWARAGE LINE, CLAENING OF CSC IN SBM-G SCHEME FY 2026-27 AT GRAM PANCHAYAT Dabla] [G.P./Dabla/2026-27/68 dated 13-08-2026][2026_PRD_588019_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JAISALMER||BDO-JAISALMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c9694cf1bf16",
+   "title": "[Operation and Maintenance with Upkeep of Building Facilities of M.T Lab and NHP Building at Sinchai Bhawan JLN Marg Jaipur for the Year 2026-27] [EE/08/2026-27][2026_WRDAS_591093_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "WRD - CE AND AS||ACE-JAIPUR-ZONE||SE-JAIPUR-CIRCLE||EE-WR DIVISION-JAIPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3981f9706029",
+   "title": "[nali nirman karya pandit ke ghar se johad ki aur raghunathbas] [03/18.08.2026][2026_PRD_591231_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-LAXMANGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e7b0e29e863d",
+   "title": "[shamshan ghat ki char diwari may any vikas karya raghunathbas] [36/18.08.2026][2026_PRD_591239_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-LAXMANGARH",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "404156c53b1b",
+   "title": "[Construction of Atal Pragati Path From Reliance Tower to Bijaraniyo Ki Dhani via Radha Krishan Ji Mandir In Village Ghatawa Km 0/0 to 1/900] [NIT No 05 of 2026-27 SE PWD CIRCLE DIDWANA][2026_CEPWD_591357_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-DEEDWANA||EE-DEEDWANA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e13d00111187",
+   "title": "[Construction of B.T Road at East Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "bb31f75e8413",
+   "title": "[Construction of Recarpet Road at East Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "aaa734754439",
+   "title": "[Construction/Repair of drain at various places, East Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_4]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d9b141141019",
+   "title": "[Supply of Street Light and Electric Material, East Side of Suratgarh Road, Sri Ganganagar] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_5]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8aead9a20b7d",
+   "title": "[Supply and Fixing of Ferro Cover East Side of Suratgarh Road, Sri Ganganagar.] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "5867c66f9dca",
+   "title": "[Thermoplastic lining at various roads, Sri Ganganagar. East side of Suratgarh Road, Sri Ganganagar.   ] [NIT 19 (2026-27) RajKaj Ref No. 24118432 Date 19-08-2026][2026_UITSG_591245_7]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "UIT- SRIGANGANAGAR||SECRETARY||Executive Engineer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "24a7e145c823",
+   "title": "[GRAM PANCHAYAT  SIRANA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [03][2026_PRD_587775_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "d0fe061ef03e",
+   "title": "[GRAM PANCHAYAT BISHANGARH  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-2] [04][2026_PRD_589063_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "dc480d4f34c4",
+   "title": "[Construction of interlocking road from Ashok Ji  shop to Mahiram Prajapat house in Nethwa village and construction of interlocking road from Thakurji Temple towards Govind Singhs house in Nethwa village] [NETHWA 71-75][2026_PRD_589074_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-TARANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "36a7f6d5f0a0",
+   "title": "[GRAM PANCHAYAT  TALIYANA  PS SAYALA MGNAREGA/VB G RAM G AND OTHER SCHEME MATERIAL SUPPLY TENDER OF GRAM PANCHAYAT FOR FY 2026-27] [04][2026_PRD_589087_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "caf483e7b3e3",
+   "title": "[Tin shed construction work in Government Higher Secondary School Gajuwas] [GAJUWAS 72-76][2026_PRD_589097_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-TARANAGAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "5bfceffec8da",
+   "title": "[Construction of Atal path Cement Concrete Pavement work from Padwa bus stand to Rot ki Ghati Via Lakhmot ka Dhola] [NIT_05_2026_27_PWD_Dn_Sagwara][2026_CEPWD_589104_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-UDAIPUR-II||SE-DUNGARPUR||EE-BENESHWAR DHAM",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "32857776d56b",
+   "title": "[Plantation work from Kuchaman to Shrimadhopur via Chitawa, Danta, Ringas (SH-113) (Motlawas)] [NIT 12/2026-27 EE PWD DN I SIKAR][2026_CEPWD_589230_21]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2b77a14989fb",
+   "title": "[Jhula Market Sanchalan Work in Dol Mela 2026.] [12/2026-27 (5051/18.08.2026)][2026_DLB_590153_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Kota||Commissioner-Baran",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a2051c0d6d17",
+   "title": "[Work including door-to-door (residential and commercial) garbage collection and segregation, road and drain cleaning and community sanitation premises cleaning in all villages of Gram Panchayat sunari] [E NIT NO 02/2026-27][2026_PRD_589467_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-S.MADHOPUR||BDO-SAWAIMADHOPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c7d32bbeb163",
+   "title": "[Annual Contract of Material Supply and Equipment Arrangement for Year 2026-27 for VB-G-RAM-G AND Other Schemes of Panchayati Raj Department for Gram Panchayat sunari] [E NIT NO 01/2026-27][2026_PRD_589470_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-S.MADHOPUR||BDO-SAWAIMADHOPUR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2dd6b1c15f5e",
+   "title": "[Rate Contract for Cutting, Welding, Threading at various WSS under Sub DN. I, bikaner ] [EE/PHED/D2/2026-27/63][2026_PHCJA_589601_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Bikaner||SE, Cr.Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "c31e740b1099",
+   "title": "[CONSTRUCTION and COMMISIONING of 150 MM DIA  02 nos SINGLE PHASE TUBEWELL UNDER SUB DIVISION MALPURA DIV MALPURA DISTRICT TONK] [EE PHED DIV MALPURA 91/2026-27][2026_PHCJA_589762_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PHED-Chief Engineer(HQ),Jaipur||ACE Region Ajmer||SE, Bisalpur Project Cr. Ajmer",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "7a17b9671722",
+   "title": "[PURANE JOHAD SE NUTAN JOHAD KI OR ATIRIKT PANI KI NIKAASI  HETU SEWERLINE DALNE KA KARYE GIGLANA] [GIGLANA126-136/18-08-2026][2026_PRD_590496_6]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-NIMRANA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "74a4c130de20",
+   "title": "[GRAM GIGLANA ME STREET LIGHT LAGANE KA KARYE] [GIGLANA126-136/18-08-2026][2026_PRD_590496_7]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-NIMRANA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "6bc518535e7c",
+   "title": "[SAHKARI SAMITI GIGLANA KI CHARDIWARI KA KARYE] [GIGLANA126-136/18-08-2026][2026_PRD_590496_8]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-ALWAR||BDO-NIMRANA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "933e3f66150c",
+   "title": "[02/2026-27/MATERIAL SUPPLY/GP BHADLIYA] [02/2026-27/MATERIAL SUPPLY/GP BHADLIYA][2026_PRD_590509_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-NAGORE||BDO-MAULASAR",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "0ba2e3f91765",
+   "title": "[Electric Repair and maintenance work in Court Complex Laxmangarh at Sikar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "560692bc364a",
+   "title": "[Electrification work in Construction of Liabrary at Nagar Palika Thanagazi, Distt. Alwar] [784 NIT 14/2026-27 EE PWD ELECT DIV ALWAR][2026_CEPWD_590536_24]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "b07c28716e05",
+   "title": "[REJUVENATION OF THE NADI TRADITIONAL WATER BODY LOCATED BEHIND THE MUNICIPAL COUNCIL OFFICE INCLUDING CLEANING THE WATER SOURCE DESILTING AND DEVELOPING A GREEN PARK IN THE SURROUNDING AREA] [E-NIVIDA SUCHAN 993 DT 19-08-2026 NP HAMIRGARH][2026_DLB_591065_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "DLB||Dy.DR-Udaipur||EO-Kapasan",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "7ebbc09fd124",
+   "title": "[Civil repair work in Qtr No V-61 Under Sub Dn Gandhi Nagar I, Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_6]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2a0bb324cacb",
+   "title": "[Civil repair work in Qtr No G-839 Section III Under Sub Dn Gandhi Nagar I, Jaipur (Sanction work) ] [ST NIT 29/2026-27 EE PWD CITY DN III JAIPUR][2026_CEPWD_591552_7]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - JAIPUR I||SE-CITY-JPR||EE-CITY-III",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "24f17a22b349",
+   "title": "[SITC OF SOLAR PLANT AT PUSHKARNA GIRLS HOSTEL (Electrical work) ] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_10]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "041385c3f00b",
+   "title": "[Electric work in Record Rooms and other Electric work in courts at Nohar, Bhadra Tibbi and Rawatsar (EW)] [Short Term E NIT NO 32/2026-27 EE PWD ELECTRIC DIVISION BIKANER ][2026_CEPWD_591664_16]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE-ELECT-JODHPUR||SE-ELECT-JODHPUR||EE-ELECT-BIKANER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "4ae68782506b",
+   "title": "[Remaining work for Renewal and Rehabilitation work on various Nagar Parishad Roads  Nagar Nigam Ajmer Package No RJ-01-09/ LSG/2022-23 ] [NIT No 12 of 2026-27 of EE PWD City Dn Ajmer ][2026_CEPWD_582048_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "58ed1b24a6bd",
+   "title": "[Remaining work for Renewal of  Road with Construction of  Divider (1) Sant Kanwar School to Ajay Nagar Modh (2) Nehru Nagar to Ramganj High School ] [NIT No 12 of 2026-27 of EE PWD City Dn Ajmer ][2026_CEPWD_582048_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "924c6af0dd73",
+   "title": "[Repair and Renovation of Johra Bai Talab Village Nanta, Ranwtha Talab and Haripura Talab Tehsil Ladpura District Kota] [CE WR ZONE KOTA NITNO-08/2026-27][2026_WRDAS_582626_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "WRD - CE AND AS||CE - WR Zone Kota||SE - WR Circle Kota||EE - WR Division Kota",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "1710abfb8b2e",
+   "title": "[Repair and Renovation Of Distributaries and Minors of Digod Lift, Tehsil Digod, District  Kota (Phase-II)] [CE WR ZONE KOTA NITNO-08/2026-27][2026_WRDAS_582626_2]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "WRD - CE AND AS||CE - WR Zone Kota||SE - WR Circle Kota||EE - WR Division Kota",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "7370c5dd80c3",
+   "title": "[Const. of Boundary Wall with Check Post and Parking Stand at Govt Girls College, Kathumar Distt Alwar] [RSAMB/Alwar/NIT-10/2026-27][2026_RSAMB_587460_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSAMB||ACE - Zone I||S.E. - Circle Jaipur||Ex.En. - Alwar",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a1cbc3574d62",
+   "title": "[E-TENDER 07/2026-27 GP SAINSAR] [E-TENDER 07/2026-27 GP SAINSAR][2026_PRD_588920_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:30 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BIKANER||BDO-PANCHU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "a392f6da0956",
+   "title": "[E-TENDER 03/2026-27 GP DHARNOK\t] [E-TENDER 03/2026-27 GP DHARNOK][2026_PRD_589005_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:50 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO-BIKANER||BDO-PANCHU",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "e37353cdfb86",
+   "title": "[GRAM PANCHAYAT  JIWANA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [03][2026_PRD_587751_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "9e1ded14c337",
+   "title": "[Const. of Disabled Friendly Toilet (03 Nos) at Govt. College, Bibirani Distt. Khairthal-Tijara.] [RSAMB/Alwar/NIT-10/2026-27][2026_RSAMB_587460_3]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSAMB||ACE - Zone I||S.E. - Circle Jaipur||Ex.En. - Alwar",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "8d05bfadb7f2",
+   "title": "[GRAM PANCHAYAT  TALIYANA  PS SAYALA WORKS INCLUDING GARBAGE COLLECTION AN SEGREGATION FORM HOUSEHOLD AND COMMERCIAL ESTABLISHMENTS, ROAD AND DRAIN CLEANING AND CLEANING OF COMMUNITY SANITARY COMPLEX AT REVENUE VILLAGE OF GRAM PANCHAYAT FOR FY 2026-27] [03][2026_PRD_587762_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- SAYALA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "400214ad063b",
+   "title": "[Construction of Govt. Savitri Bai Phule OBC Girls Hostel (50 Bedded) at Loonkaransar District Bikaner] [NIB No 04/2026-27][2026_RSAMB_583606_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "RSAMB||ACE - Zone II||S.E. - Circle SGNR||Ex.En. - Bikaner",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "99c1ab06fcd0",
+   "title": "[PACKAGE NO-12/2026-27_KHAJUWALA] [PACKAGE NO-12/2026-27_KHAJUWALA][2026_WDSC_585538_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "648660e0dece",
+   "title": "[Rate contract tender invite for meterial and equpment supply for VB G RAM G and other panchayatiraj schemes GP Pannasar panchyat samiti bhaniyana jaisalmer For Financial Year 2026  2027] [E-Tender 01/2026-27/GP-Pannasar][2026_PRD_585447_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Panchayati Raj Department||Secretary and Commissioner||CEO- JAISALMER||BDO-BHANIYANA",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2449f3de261b",
+   "title": "[PACKAGE NO-04/2026-27_NOKHA] [PACKAGE NO-04/2026-27_NOKHA][2026_WDSC_585614_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "2d9895280c00",
+   "title": "[PACKAGE NO-06/2026-27_NOKHA] [PACKAGE NO-06/2026-27_NOKHA][2026_WDSC_585626_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  },
+  {
+   "id": "3621d06d9be1",
+   "title": "[PACKAGE NO-05/2026-27_NOKHA] [PACKAGE NO-05/2026-27_NOKHA][2026_WDSC_585621_1]",
+   "ref_no": "",
+   "closing": "25-Aug-2026 06:00 PM",
+   "org_chain": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)",
+   "source": "closing today",
+   "days_left": -1
+  }
+ ],
+ "details": {
+  "944a2ea2b7b6": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_592621_1",
+   "ref_no": "KERODI/2026-27/2781",
+   "category": "Goods",
+   "value_raw": "95,00,000",
+   "value_inr": 9500000,
+   "emd": "1,90,000",
+   "fee": "1,500",
+   "prod_cat": "Supply of Materials/Hiring of Goods",
+   "location": "GP KERODI",
+   "pincode": "303106",
+   "period": "365",
+   "bid_close": "31-Aug-2026 09:00 AM",
+   "dl_end": "31-Aug-2026 09:00 AM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- JAIPUR||BDO-PAWTA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "304.63"
+    },
+    {
+     "name": "Nitvbg.pdf",
+     "size_kb": "2363.01"
+    },
+    {
+     "name": "BOQ_1052139.xls",
+     "size_kb": "278.00"
+    }
+   ]
+  },
+  "9b06c3e62bc8": {
+   "captcha_present": false,
+   "tender_id": "2026_AVVNL_592611_1",
+   "ref_no": "AVV2627WSOB00234",
+   "category": "Works",
+   "value_raw": "52,00,000",
+   "value_inr": 5200000,
+   "emd": "1,04,000",
+   "fee": "1,770",
+   "prod_cat": "Civil Works - Buildings",
+   "location": "Devipura bani",
+   "pincode": "333303",
+   "period": "240",
+   "bid_close": "08-Sep-2026 11:00 AM",
+   "dl_end": "08-Sep-2026 11:00 AM",
+   "org": "Ajmer VVNL - MD||CE-COMMERCIAL||SE-CIVIL AJMER||XEN",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "3325.49"
+    },
+    {
+     "name": "devipurabanispecification.pdf",
+     "size_kb": "1928.18"
+    },
+    {
+     "name": "BOQ_1052121.xls",
+     "size_kb": "365.50"
+    }
+   ]
+  },
+  "616b66fd4bda": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_592603_1",
+   "ref_no": "NIT 02/2026-27 G P VARMANDAL",
+   "category": "Works",
+   "value_raw": "35,00,000",
+   "value_inr": 3500000,
+   "emd": "70,000",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "G P VARMANDAL",
+   "pincode": "312605",
+   "period": "NA",
+   "bid_close": "31-Aug-2026 11:00 AM",
+   "dl_end": "31-Aug-2026 11:00 AM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-PRATAPGARH||BDO-PRATPGARH",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "1034.88"
+    },
+    {
+     "name": "BOQ_1052118.xls",
+     "size_kb": "311.00"
+    },
+    {
+     "name": "2ALD.pdf",
+     "size_kb": "5776.12"
+    }
+   ]
+  },
+  "8bbbc7fc94d3": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_592579_1",
+   "ref_no": "910",
+   "category": "Works",
+   "value_raw": "9,66,000",
+   "value_inr": 966000,
+   "emd": "19,320",
+   "fee": "500",
+   "prod_cat": "Civil Works - Roads",
+   "location": "Gp Hansmahal Ps Bassi Jaipur",
+   "pincode": "303301",
+   "period": "NA",
+   "bid_close": "01-Sep-2026 02:00 PM",
+   "dl_end": "01-Sep-2026 02:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- JAIPUR||BDO-BASSI",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "305.45"
+    },
+    {
+     "name": "BOQ_1052066.xls",
+     "size_kb": "277.00"
+    },
+    {
+     "name": "techhm.pdf",
+     "size_kb": "2465.89"
+    }
+   ]
+  },
+  "4cc865771d30": {
+   "captcha_present": false,
+   "tender_id": "2026_AVVNL_592631_1",
+   "ref_no": "AVV2627WSOB00238",
+   "category": "Works",
+   "value_raw": "9,00,000",
+   "value_inr": 900000,
+   "emd": "18,000",
+   "fee": "590",
+   "prod_cat": "Civil Works - Buildings",
+   "location": "chhwasari and bhatiwar",
+   "pincode": "333012",
+   "period": "120",
+   "bid_close": "08-Sep-2026 11:00 AM",
+   "dl_end": "08-Sep-2026 11:00 AM",
+   "org": "Ajmer VVNL - MD||CE-COMMERCIAL||SE-CIVIL AJMER||XEN",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "3325.49"
+    },
+    {
+     "name": "chawasribhatiwarspecification.pdf",
+     "size_kb": "1924.86"
+    },
+    {
+     "name": "BOQ_1052151.xls",
+     "size_kb": "337.50"
+    }
+   ]
+  },
+  "2891e866e0be": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_592559_1",
+   "ref_no": "24201672",
+   "category": "Works",
+   "value_raw": "5,00,000",
+   "value_inr": 500000,
+   "emd": "10,000",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "Sema",
+   "pincode": "313322",
+   "period": "365",
+   "bid_close": "31-Aug-2026 06:00 PM",
+   "dl_end": "31-Aug-2026 06:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-RAJSAMAND||BDO-KHAMNOR",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "633.17"
+    },
+    {
+     "name": "PrototaipAVASBIDDNN.pdf",
+     "size_kb": "742.03"
+    },
+    {
+     "name": "BOQ_1052124.xls",
+     "size_kb": "256.00"
+    }
+   ]
+  },
+  "14f1b9fefee5": {
+   "captcha_present": false,
+   "tender_id": "2026_RSMML_571145_1",
+   "ref_no": "Contract 12",
+   "category": "Works",
+   "value_raw": "9,00,000",
+   "value_inr": 900000,
+   "emd": "18,000",
+   "fee": "590",
+   "prod_cat": "Civil Works",
+   "location": "Udaipur",
+   "pincode": "313001",
+   "period": "120",
+   "bid_close": "25-Aug-2026 03:00 PM",
+   "dl_end": "25-Aug-2026 03:00 PM",
+   "org": "RSMML||Corporate Office-Udaipur",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "304.12"
+    },
+    {
+     "name": "12tender.pdf",
+     "size_kb": "837.69"
+    },
+    {
+     "name": "BOQ_1016164.xls",
+     "size_kb": "290.00"
+    }
+   ]
+  },
+  "216b72194d37": {
+   "captcha_present": false,
+   "tender_id": "2026_DLB_548779_1",
+   "ref_no": "6345",
+   "category": "Goods",
+   "value_raw": "40,00,00,000",
+   "value_inr": 400000000,
+   "emd": "80,00,000",
+   "fee": "5,000",
+   "prod_cat": "Vehicles/Vehicle Spares",
+   "location": "ULBs of Rajasthan",
+   "pincode": "302005",
+   "period": "270",
+   "bid_close": "25-Aug-2026 03:00 PM",
+   "dl_end": "25-Aug-2026 03:00 PM",
+   "org": "DLB",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "314.71"
+    },
+    {
+     "name": "tech_prebid_978364.pdf",
+     "size_kb": "2002.56"
+    },
+    {
+     "name": "BidDocsFire3000Ltr.pdf",
+     "size_kb": "9633.45"
+    },
+    {
+     "name": "BOQ_978364.xls",
+     "size_kb": "235.50"
+    }
+   ]
+  },
+  "bc8ab817db77": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_592246_4",
+   "ref_no": "SHORT TERM E-NIT NO 02/2026-27 GP BHOJAN",
+   "category": "Works",
+   "value_raw": "9,99,000",
+   "value_inr": 999000,
+   "emd": "19,980",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "BHOJAN",
+   "pincode": "331023",
+   "period": "90",
+   "bid_close": "25-Aug-2026 03:00 PM",
+   "dl_end": "25-Aug-2026 03:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-RAJGARH",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "1016.38"
+    },
+    {
+     "name": "BOQ_1051534.xls",
+     "size_kb": "322.50"
+    }
+   ]
+  },
+  "10c049eb1561": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_591001_2",
+   "ref_no": "07/2026-27/Gram Panchayat Dhaba jhalar me 3 work as rule 181",
+   "category": "Works",
+   "value_raw": "4,55,851",
+   "value_inr": 455851,
+   "emd": "9,117",
+   "fee": "500",
+   "prod_cat": "Miscellaneous Works",
+   "location": "Gram Panchayat Dhaba jhalar",
+   "pincode": "335804",
+   "period": "270",
+   "bid_close": "25-Aug-2026 04:00 PM",
+   "dl_end": "25-Aug-2026 04:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-SURATGARH",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "9104.92"
+    },
+    {
+     "name": "nividaa.pdf",
+     "size_kb": "9088.33"
+    },
+    {
+     "name": "BOQ_1049461.xls",
+     "size_kb": "230.00"
+    }
+   ]
+  },
+  "ed84cf5fe681": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590983_1",
+   "ref_no": "05/2026-27/Interloking sadak nirman sahabram ke ghar se om beniwal ke ghar se hote huye pakki sadak",
+   "category": "Works",
+   "value_raw": "10,00,000",
+   "value_inr": 1000000,
+   "emd": "20,000",
+   "fee": "500",
+   "prod_cat": "Miscellaneous Works",
+   "location": "Gram Panchayat Govindsar",
+   "pincode": "335804",
+   "period": "270",
+   "bid_close": "25-Aug-2026 04:00 PM",
+   "dl_end": "25-Aug-2026 04:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHARATPUR||BDO-UCHAIN",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "8481.27"
+    },
+    {
+     "name": "boq.xls",
+     "size_kb": "229.50"
+    },
+    {
+     "name": "sahabram.pdf",
+     "size_kb": "8465.46"
+    }
+   ]
+  },
+  "6582377cac56": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590046_2",
+   "ref_no": "05/2026-27/Gram panchayat nirwana work as 181",
+   "category": "Works",
+   "value_raw": "14,99,796",
+   "value_inr": 1499796,
+   "emd": "29,996",
+   "fee": "500",
+   "prod_cat": "Miscellaneous Works",
+   "location": "Gram panchayat nirwana",
+   "pincode": "335804",
+   "period": "280",
+   "bid_close": "25-Aug-2026 04:00 PM",
+   "dl_end": "25-Aug-2026 04:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-SURATGARH",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "8998.61"
+    },
+    {
+     "name": "nit.pdf",
+     "size_kb": "8981.91"
+    },
+    {
+     "name": "BOQ_1047863.xls",
+     "size_kb": "230.00"
+    }
+   ]
+  },
+  "58a47c588057": {
+   "captcha_present": false,
+   "tender_id": "2026_JDAJO_589753_1",
+   "ref_no": "JoDA/Nit-11/MLA-LAD/2026-27",
+   "category": "Works",
+   "value_raw": "5,00,000",
+   "value_inr": 500000,
+   "emd": "10,000",
+   "fee": "500",
+   "prod_cat": "Electrical Works",
+   "location": "JDA JODHPUR",
+   "pincode": "342001",
+   "period": "90",
+   "bid_close": "25-Aug-2026 04:00 PM",
+   "dl_end": "25-Aug-2026 04:00 PM",
+   "org": "Jodhpur Development Authority",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "1621.52"
+    },
+    {
+     "name": "BOQ_1047356.xls",
+     "size_kb": "306.50"
+    },
+    {
+     "name": "Binder1.pdf",
+     "size_kb": "1644.92"
+    }
+   ]
+  },
+  "36ae0e7b8121": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_591495_1",
+   "ref_no": "05/2026-27/Aanganbari kendra nirman amarpura GP rajiyasar statiion",
+   "category": "Works",
+   "value_raw": "12,00,000",
+   "value_inr": 1200000,
+   "emd": "24,000",
+   "fee": "500",
+   "prod_cat": "Miscellaneous Works",
+   "location": "Gram Panchayat Rajiyasar Station",
+   "pincode": "335804",
+   "period": "120",
+   "bid_close": "25-Aug-2026 04:00 PM",
+   "dl_end": "25-Aug-2026 04:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- GANGANAGAR||BDO-GHARHASANA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "7551.17"
+    },
+    {
+     "name": "rajiyasaraaganbari.pdf",
+     "size_kb": "7534.50"
+    },
+    {
+     "name": "BOQ_1050302.xls",
+     "size_kb": "229.50"
+    }
+   ]
+  },
+  "1f5adc2a098e": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590525_1",
+   "ref_no": "05/2026-27 CC interloking work GP Gazipur",
+   "category": "Works",
+   "value_raw": "5,00,000",
+   "value_inr": 500000,
+   "emd": "10,000",
+   "fee": "500",
+   "prod_cat": "Civil Works - Roads",
+   "location": "Gram Panchayat Gazipur",
+   "pincode": "321613",
+   "period": "30",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "7623.57"
+    },
+    {
+     "name": "BOQ_1048710.xls",
+     "size_kb": "230.50"
+    }
+   ]
+  },
+  "2222af935c7b": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590959_1",
+   "ref_no": "sarthuna/2",
+   "category": "Works",
+   "value_raw": "13,67,985",
+   "value_inr": 1367985,
+   "emd": "27,360",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "sarthuna",
+   "pincode": "314402",
+   "period": "NA",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- DUNGARPUR||BDO- SIMALAWARA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "532.56"
+    },
+    {
+     "name": "detail.pdf",
+     "size_kb": "10892.62"
+    },
+    {
+     "name": "BOQ_1049507.xls",
+     "size_kb": "236.00"
+    }
+   ]
+  },
+  "a514a21d19c0": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590518_1",
+   "ref_no": "03/2026-27 CC interloking work GP Gazipur",
+   "category": "Works",
+   "value_raw": "5,00,000",
+   "value_inr": 500000,
+   "emd": "10,000",
+   "fee": "500",
+   "prod_cat": "Civil Works - Roads",
+   "location": "Gram Panchayat Gazipur",
+   "pincode": "321613",
+   "period": "30",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "7245.28"
+    },
+    {
+     "name": "BOQ_1048698.xls",
+     "size_kb": "230.50"
+    }
+   ]
+  },
+  "6685bdc06475": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590523_1",
+   "ref_no": "04/2026-27 CC interloking work GP Gazipur",
+   "category": "Works",
+   "value_raw": "5,00,000",
+   "value_inr": 500000,
+   "emd": "10,000",
+   "fee": "500",
+   "prod_cat": "Civil Works - Roads",
+   "location": "Gram Panchayat Gazipur",
+   "pincode": "321613",
+   "period": "30",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "7801.58"
+    },
+    {
+     "name": "BOQ_1048706.xls",
+     "size_kb": "230.50"
+    }
+   ]
+  },
+  "3a7b91b9ce3b": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590514_1",
+   "ref_no": "02/2026-27 CC interloking work GP Gazipur",
+   "category": "Works",
+   "value_raw": "5,00,000",
+   "value_inr": 500000,
+   "emd": "10,000",
+   "fee": "500",
+   "prod_cat": "Civil Works - Roads",
+   "location": "Gram Panchayat Gazipur",
+   "pincode": "321613",
+   "period": "30",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-DAUSA||BDO-MAHUVA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "6912.80"
+    },
+    {
+     "name": "BOQ_1048692.xls",
+     "size_kb": "230.50"
+    }
+   ]
+  },
+  "bad613629275": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590823_1",
+   "ref_no": "NIT_06_GOVINDPURA_ATAR _2026",
+   "category": "Works",
+   "value_raw": "8,00,000",
+   "value_inr": 800000,
+   "emd": "16,000",
+   "fee": "500",
+   "prod_cat": "Miscellaneous Works",
+   "location": "WORK SITE",
+   "pincode": "321408",
+   "period": "280",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-BHARATPUR||BDO-BAIR",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "360.69"
+    },
+    {
+     "name": "TF06Govin.pdf",
+     "size_kb": "4768.49"
+    },
+    {
+     "name": "BOQ_1049125.xls",
+     "size_kb": "277.00"
+    }
+   ]
+  },
+  "3c9c60b6f67b": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_589645_1",
+   "ref_no": "HANDPUMP AND TUBEWELL E NIVIDA",
+   "category": "Works",
+   "value_raw": "90,00,000",
+   "value_inr": 9000000,
+   "emd": "1,80,000",
+   "fee": "2,000",
+   "prod_cat": "Machineries/ Mechanical Engg Items",
+   "location": "PANCHAYAT SAMITI",
+   "pincode": "305922",
+   "period": "270",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-AJMER||BDO-JAWAJA",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "10306.67"
+    },
+    {
+     "name": "HANDPUMPFINAN.pdf",
+     "size_kb": "1113.03"
+    }
+   ]
+  },
+  "db8935ca3a1a": {
+   "captcha_present": false,
+   "tender_id": "2026_WDSC_582782_1",
+   "ref_no": "NIT 40/2026-27 SE and PM",
+   "category": "Works",
+   "value_raw": "2,04,79,000",
+   "value_inr": 20479000,
+   "emd": "4,09,581",
+   "fee": "2,000",
+   "prod_cat": "Civil Works",
+   "location": "Bana Kalan",
+   "pincode": "313902",
+   "period": "NA",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Deptt. of Watershed Dev. and Soil Conservation||CEO-SLNA Cum Director||PM-WCDC and SE(LR)||Executive Engineer (LR)",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "712.26"
+    },
+    {
+     "name": "40_BID.pdf",
+     "size_kb": "1395.39"
+    },
+    {
+     "name": "BOQ_1035362.xls",
+     "size_kb": "311.50"
+    }
+   ]
+  },
+  "d01d3be4552f": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_590879_1",
+   "ref_no": "66/18-08-2026kasid",
+   "category": "Works",
+   "value_raw": "7,00,000",
+   "value_inr": 700000,
+   "emd": "14,000",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "KAN SINGH SINGH",
+   "pincode": "342307",
+   "period": "NA",
+   "bid_close": "25-Aug-2026 05:00 PM",
+   "dl_end": "25-Aug-2026 05:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-JODHPUR||BDO-BAAP",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "564.00"
+    },
+    {
+     "name": "biddocumentkasid.pdf",
+     "size_kb": "11166.42"
+    },
+    {
+     "name": "BOQ_1049268.xls",
+     "size_kb": "279.00"
+    }
+   ]
+  },
+  "90cf96283eb2": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_589010_1",
+   "ref_no": "kohina 67-71",
+   "category": "Works",
+   "value_raw": "14,67,000",
+   "value_inr": 1467000,
+   "emd": "29,340",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "kohina",
+   "pincode": "331304",
+   "period": "NA",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO-CHURU||BDO-TARANAGAR",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "502.66"
+    },
+    {
+     "name": "Nit00002documentsigned.pdf",
+     "size_kb": "919.09"
+    },
+    {
+     "name": "BOQ_1045891.xls",
+     "size_kb": "262.50"
+    }
+   ]
+  },
+  "e76ff8ecec54": {
+   "captcha_present": false,
+   "tender_id": "2026_PRD_589069_1",
+   "ref_no": "NIT REF NO 2026-27/135 DT 14/08/2026 GP BIBALSAR",
+   "category": "Goods",
+   "value_raw": "60,00,000",
+   "value_inr": 6000000,
+   "emd": "1,20,000",
+   "fee": "1,000",
+   "prod_cat": "Civil Construction Goods",
+   "location": "BIBALSAR",
+   "pincode": "343001",
+   "period": "220",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "Panchayati Raj Department||Secretary and Commissioner||CEO- JALORE||BDO- JALORE",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "10165.09"
+    },
+    {
+     "name": "BOQ_1045991.xls",
+     "size_kb": "279.00"
+    }
+   ]
+  },
+  "1d1f88eface9": {
+   "captcha_present": false,
+   "tender_id": "2026_CEPWD_589230_1",
+   "ref_no": "NIT 12/2026-27 EE PWD DN I SIKAR",
+   "category": "Works",
+   "value_raw": "2,56,000",
+   "value_inr": 256000,
+   "emd": "5,120",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "SIKAR",
+   "pincode": "332001",
+   "period": "60",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "4254.31"
+    },
+    {
+     "name": "Tendernotice_2.pdf",
+     "size_kb": "11956.13"
+    },
+    {
+     "name": "BOQ_1046314.xls",
+     "size_kb": "234.00"
+    },
+    {
+     "name": "1.pdf",
+     "size_kb": "933.26"
+    }
+   ]
+  },
+  "8c92c6c0e34f": {
+   "captcha_present": false,
+   "tender_id": "2026_CEPWD_589230_2",
+   "ref_no": "NIT 12/2026-27 EE PWD DN I SIKAR",
+   "category": "Works",
+   "value_raw": "2,95,000",
+   "value_inr": 295000,
+   "emd": "5,900",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "Sikar",
+   "pincode": "332001",
+   "period": "30",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "4254.31"
+    },
+    {
+     "name": "Tendernotice_2.pdf",
+     "size_kb": "11956.13"
+    },
+    {
+     "name": "BOQ_1046449.xls",
+     "size_kb": "245.00"
+    }
+   ]
+  },
+  "131d31473570": {
+   "captcha_present": false,
+   "tender_id": "2026_CEPWD_589230_3",
+   "ref_no": "NIT 12/2026-27 EE PWD DN I SIKAR",
+   "category": "Works",
+   "value_raw": "3,94,000",
+   "value_inr": 394000,
+   "emd": "7,880",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "Sikar",
+   "pincode": "332001",
+   "period": "60",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "4254.31"
+    },
+    {
+     "name": "Tendernotice_2.pdf",
+     "size_kb": "11956.13"
+    },
+    {
+     "name": "BOQ_1046453.xls",
+     "size_kb": "248.00"
+    }
+   ]
+  },
+  "1fd0dd0d1b50": {
+   "captcha_present": false,
+   "tender_id": "2026_CEPWD_589230_4",
+   "ref_no": "NIT 12/2026-27 EE PWD DN I SIKAR",
+   "category": "Works",
+   "value_raw": "5,91,000",
+   "value_inr": 591000,
+   "emd": "11,820",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "Sikar",
+   "pincode": "332001",
+   "period": "60",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "4254.31"
+    },
+    {
+     "name": "Tendernotice_2.pdf",
+     "size_kb": "11956.13"
+    },
+    {
+     "name": "4.pdf",
+     "size_kb": "1292.64"
+    },
+    {
+     "name": "BOQ_1046457.xls",
+     "size_kb": "244.00"
+    }
+   ]
+  },
+  "eefebe2d358b": {
+   "captcha_present": false,
+   "tender_id": "2026_CEPWD_589230_5",
+   "ref_no": "NIT 12/2026-27 EE PWD DN I SIKAR",
+   "category": "Works",
+   "value_raw": "14,63,000",
+   "value_inr": 1463000,
+   "emd": "29,260",
+   "fee": "500",
+   "prod_cat": "Civil Works",
+   "location": "Sikar",
+   "pincode": "332001",
+   "period": "60",
+   "bid_close": "25-Aug-2026 06:00 PM",
+   "dl_end": "25-Aug-2026 06:00 PM",
+   "org": "PWD - CE AND AS||ACE - JAIPUR I||SE-SIKAR||EE-SIKAR I",
+   "documents": [
+    {
+     "name": "Tendernotice_1.pdf",
+     "size_kb": "4254.31"
+    },
+    {
+     "name": "Tendernotice_2.pdf",
+     "size_kb": "11956.13"
+    },
+    {
+     "name": "5.pdf",
+     "size_kb": "11185.13"
+    },
+    {
+     "name": "BOQ_1046466.xls",
+     "size_kb": "352.00"
+    }
+   ]
+  }
+ },
+ "sources": {
+  "live_feed": {
+   "count": 10,
+   "seconds": 0.72
+  },
+  "closing_today": {
+   "count": 234,
+   "seconds": 51.75,
+   "pages": [
+    {
+     "page": 1,
+     "cum": 10,
+     "t": 0.56
+    },
+    {
+     "page": 2,
+     "cum": 16,
+     "t": 2.0
+    },
+    {
+     "page": 3,
+     "cum": 25,
+     "t": 3.47
+    },
+    {
+     "page": 4,
+     "cum": 35,
+     "t": 4.9
+    },
+    {
+     "page": 5,
+     "cum": 40,
+     "t": 6.36
+    },
+    {
+     "page": 6,
+     "cum": 49,
+     "t": 7.82
+    },
+    {
+     "page": 7,
+     "cum": 59,
+     "t": 9.33
+    },
+    {
+     "page": 8,
+     "cum": 63,
+     "t": 10.81
+    },
+    {
+     "page": 9,
+     "cum": 73,
+     "t": 12.3
+    },
+    {
+     "page": 10,
+     "cum": 83,
+     "t": 13.76
+    },
+    {
+     "page": 11,
+     "cum": 92,
+     "t": 15.31
+    },
+    {
+     "page": 12,
+     "cum": 102,
+     "t": 16.83
+    },
+    {
+     "page": 13,
+     "cum": 109,
+     "t": 18.39
+    },
+    {
+     "page": 14,
+     "cum": 119,
+     "t": 19.95
+    },
+    {
+     "page": 15,
+     "cum": 127,
+     "t": 21.64
+    },
+    {
+     "page": 16,
+     "cum": 136,
+     "t": 23.11
+    },
+    {
+     "page": 17,
+     "cum": 146,
+     "t": 24.6
+    },
+    {
+     "page": 18,
+     "cum": 152,
+     "t": 26.04
+    },
+    {
+     "page": 19,
+     "cum": 157,
+     "t": 27.49
+    },
+    {
+     "page": 20,
+     "cum": 166,
+     "t": 28.91
+    },
+    {
+     "page": 21,
+     "cum": 168,
+     "t": 30.34
+    },
+    {
+     "page": 22,
+     "cum": 172,
+     "t": 31.77
+    },
+    {
+     "page": 23,
+     "cum": 176,
+     "t": 33.21
+    },
+    {
+     "page": 24,
+     "cum": 181,
+     "t": 34.66
+    },
+    {
+     "page": 25,
+     "cum": 185,
+     "t": 36.08
+    },
+    {
+     "page": 26,
+     "cum": 195,
+     "t": 37.49
+    },
+    {
+     "page": 27,
+     "cum": 201,
+     "t": 38.91
+    },
+    {
+     "page": 28,
+     "cum": 203,
+     "t": 40.34
+    },
+    {
+     "page": 29,
+     "cum": 207,
+     "t": 41.75
+    },
+    {
+     "page": 30,
+     "cum": 214,
+     "t": 43.17
+    },
+    {
+     "page": 31,
+     "cum": 218,
+     "t": 44.6
+    },
+    {
+     "page": 32,
+     "cum": 223,
+     "t": 46.04
+    },
+    {
+     "page": 33,
+     "cum": 225,
+     "t": 47.46
+    },
+    {
+     "page": 34,
+     "cum": 228,
+     "t": 48.88
+    },
+    {
+     "page": 35,
+     "cum": 234,
+     "t": 50.32
+    },
+    {
+     "page": 36,
+     "cum": 234,
+     "t": 51.73
+    }
+   ]
+  }
+ },
+ "captcha_pages_seen": 0,
+ "captured_at": "2026-08-25T14:11:00",
+ "captured_at_display": "25 August 2026, 2:11 PM",
+ "run_date": "2026-08-25",
+ "is_default": true
+}

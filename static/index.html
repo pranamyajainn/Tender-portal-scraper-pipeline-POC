@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goodwill — Tender Discovery</title>
+<style>
+:root{
+  --bg:#F6F5F2; --card:#FFFFFF; --ink:#15181B; --ink2:#4A5157; --ink3:#868D94;
+  --line:#E4E2DC; --accent:#1B4B8F; --accent-soft:#EAF0F9;
+  --good:#0E7A3C; --good-soft:#E4F3E9; --good-line:#B7DFC7;
+  --warn:#9A5B00; --warn-soft:#FBF0DC;
+  --drop1:#C9C5BD; --drop2:#D6CEC1; --drop3:#CFCBD6;
+  --r:16px; --shadow:0 1px 2px rgba(20,24,28,.05), 0 8px 26px rgba(20,24,28,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink); font-size:18px; line-height:1.5;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; padding-bottom:180px;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:sticky; top:0; z-index:60; background:rgba(246,245,242,.93);
+  backdrop-filter:saturate(1.4) blur(12px); border-bottom:1px solid var(--line);
+}
+.bar-in{max-width:1180px;margin:0 auto;padding:16px 40px;display:flex;align-items:center;gap:22px}
+.brand{font-size:19px;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
+.brand span{color:var(--ink3);font-weight:450}
+.status{flex:1;color:var(--ink2);font-size:17px;min-width:0;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap}
+.mode-pill{
+  display:flex;align-items:center;gap:9px;font-size:15px;color:var(--ink2);
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;white-space:nowrap
+}
+.mode-dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.mode-pill.live .mode-dot{background:#C0392B;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+.badge{
+  display:flex;align-items:center;gap:13px;background:var(--good-soft);
+  border:1.5px solid var(--good-line);border-radius:14px;padding:10px 20px;white-space:nowrap
+}
+.badge .tick{
+  width:30px;height:30px;border-radius:50%;background:var(--good);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;flex:none
+}
+.badge .lbl{font-size:14px;color:var(--good);letter-spacing:.05em;text-transform:uppercase;font-weight:650}
+.badge .val{font-size:26px;font-weight:700;color:var(--good);line-height:1.05}
+
+/* ---------- settings ---------- */
+.controls{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:28px 32px;margin:34px 0}
+.ctrl-grid{display:grid;grid-template-columns:1fr 1fr 2fr;gap:32px;align-items:start}
+.field>label,.legend{display:block;font-size:14px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink3);font-weight:650;margin-bottom:11px;min-height:40px}
+select{
+  width:100%;font-size:20px;font-family:inherit;color:var(--ink);background:#fff;
+  border:1.5px solid var(--line);border-radius:11px;padding:13px 44px 13px 16px;appearance:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9'><path d='M1 1l6 6 6-6' stroke='%234A5157' stroke-width='2' fill='none' stroke-linecap='round'/></svg>");
+  background-repeat:no-repeat;background-position:right 16px center;cursor:pointer
+}
+select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:16px;background:#fff;
+  border:1.5px solid var(--line);border-radius:11px;padding:11px 17px;cursor:pointer;
+  user-select:none;transition:.14s}
+.chip:hover{border-color:#CFCCC4}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.box{width:21px;height:21px;border-radius:6px;border:1.8px solid #C6C3BB;flex:none;
+  display:flex;align-items:center;justify-content:center;transition:.14s}
+.box::after{content:"";width:10px;height:6px;border-left:2.4px solid #fff;border-bottom:2.4px solid #fff;
+  transform:rotate(-45deg) scale(.4);opacity:0;transition:.14s;margin-top:-2px}
+.chip.on{border-color:var(--accent);background:var(--accent-soft)}
+.chip.on .box{background:var(--accent);border-color:var(--accent)}
+.chip.on .box::after{opacity:1;transform:rotate(-45deg) scale(1)}
+.ctrl-foot{display:flex;align-items:center;gap:22px;margin-top:28px;padding-top:24px;
+  border-top:1px solid var(--line);flex-wrap:wrap}
+.ctrl-foot .legend{min-height:0}
+.seg{display:inline-flex;background:#EFEDE8;border-radius:11px;padding:4px;gap:3px}
+.seg button{font:inherit;font-size:17px;border:0;background:transparent;color:var(--ink2);
+  padding:10px 22px;border-radius:8px;cursor:pointer;transition:.14s;font-weight:500}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.09);font-weight:600}
+.seg button:disabled{opacity:.4;cursor:not-allowed}
+.run{font:inherit;font-size:19px;font-weight:600;background:var(--accent);color:#fff;border:0;
+  border-radius:11px;padding:15px 40px;cursor:pointer;transition:.14s}
+.run:hover{background:#16407A}
+.run:disabled{background:#A8B4C6;cursor:not-allowed}
+.hint{color:var(--ink3);font-size:16px}
+
+/* ---------- stages ---------- */
+.stage{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:34px 36px;margin-bottom:24px;opacity:.36;
+  transition:opacity .5s, transform .5s; transform:translateY(6px)}
+.stage.on{opacity:1;transform:none}
+.stage.done{opacity:.86}
+.s-head{display:flex;align-items:baseline;gap:16px;margin-bottom:26px}
+.s-num{font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--ink3)}
+.s-title{font-size:29px;font-weight:650;letter-spacing:-.02em}
+.s-sub{color:var(--ink3);font-size:17px;margin-left:auto;text-align:right}
+
+/* stage 1 */
+.src-grid{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:24px;align-items:stretch}
+.src{border:1px solid var(--line);border-radius:13px;padding:22px 24px;background:#FCFBF9;
+  display:flex;flex-direction:column;justify-content:space-between;min-height:172px}
+.src.off{opacity:.4}
+.src-name{font-size:20px;font-weight:600}
+.src-sub{color:var(--ink3);font-size:16px;margin-top:3px}
+.src-n{font-size:52px;font-weight:660;letter-spacing:-.03em;line-height:1;margin-top:18px;
+  font-variant-numeric:tabular-nums}
+.src-tag{font-size:15px;color:var(--ink3);margin-top:8px;min-height:22px}
+.src.busy{border-color:var(--accent);background:var(--accent-soft)}
+.total{border:1.5px solid var(--accent);background:var(--accent-soft);border-radius:13px;
+  padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
+.total .k{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:650}
+.total .v{font-size:78px;font-weight:680;letter-spacing:-.035em;line-height:1;
+  color:var(--accent);font-variant-numeric:tabular-nums;margin-top:6px}
+.total .s{color:var(--ink2);font-size:16px;margin-top:8px}
+
+/* stage 2 */
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.f-grid>*{min-width:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start;min-height:150px}
+.dot{width:13px;height:13px;border-radius:4px;background:var(--accent);transition:.45s ease}
+.dot.d{transform:scale(.55);opacity:.75}
+.dot.d.r-deadline{background:var(--drop1)}
+.dot.d.r-category{background:var(--drop2)}
+.dot.d.r-notworks{background:var(--drop3)}
+.remain{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
+.remain .n{font-size:60px;font-weight:680;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.remain .t{color:var(--ink2);font-size:19px}
+.tally{list-style:none;display:flex;flex-direction:column;gap:12px}
+.tally li{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:11px;
+  padding:15px 18px;background:#FCFBF9;transition:opacity .3s}
+.tally li.zero{opacity:.45}
+.tally .sw{width:14px;height:14px;border-radius:4px;flex:none}
+.tally .rn{flex:1;font-size:19px;min-width:0}
+.tally .rc{font-size:26px;font-weight:660;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.ticker{margin-top:26px;border-top:1px solid var(--line);padding-top:18px;min-height:132px}
+.tick-row{display:flex;gap:14px;align-items:baseline;font-size:17px;color:var(--ink2);
+  padding:6px 0;animation:fadeUp .35s ease;min-width:0}
+.tick-row .tt{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tick-row .tr{color:var(--ink3);font-style:italic;white-space:nowrap;flex:none}
+@keyframes fadeUp{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.kept-line{margin-top:24px;padding:18px 22px;border-radius:12px;background:var(--good-soft);
+  border:1px solid var(--good-line);font-size:21px;color:var(--good);font-weight:600}
+
+/* stage 3 */
+.spot{border:1.5px solid var(--accent);border-radius:14px;padding:28px 30px;background:#FCFDFF;
+  min-height:280px;animation:fadeUp .3s ease}
+.spot .opening{color:var(--accent);font-size:16px;letter-spacing:.05em;text-transform:uppercase;
+  font-weight:650;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.spin{width:14px;height:14px;border:2.4px solid var(--accent);border-right-color:transparent;
+  border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spot h3{font-size:25px;font-weight:620;letter-spacing:-.015em;line-height:1.32;margin-bottom:22px}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 30px}
+.kv .k{font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:650}
+.kv .v{font-size:20px;margin-top:3px;line-height:1.35}
+.kv .v.big{font-size:26px;font-weight:650;letter-spacing:-.02em}
+.rev{opacity:0;animation:fadeUp .34s ease forwards}
+.files{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}
+.files .k{font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);
+  font-weight:650;margin-bottom:12px}
+.file{display:flex;align-items:center;gap:13px;font-size:18px;padding:7px 0}
+.file .ic{width:26px;height:32px;border-radius:4px;background:#EEECE6;border:1px solid var(--line);
+  flex:none;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;
+  color:var(--ink3);letter-spacing:.02em}
+.file .sz{color:var(--ink3);font-size:16px;margin-left:auto;font-variant-numeric:tabular-nums}
+.verdict{margin-top:22px;display:inline-flex;align-items:center;gap:10px;border-radius:999px;
+  padding:9px 20px;font-size:18px;font-weight:600;animation:fadeUp .3s ease}
+.verdict.yes{background:var(--good-soft);color:var(--good);border:1px solid var(--good-line)}
+.verdict.no{background:#F1EFEA;color:var(--ink2);border:1px solid var(--line)}
+.donelist{margin-top:24px;display:flex;flex-direction:column;gap:9px}
+.done-row{display:flex;align-items:center;gap:16px;padding:14px 18px;border:1px solid var(--line);
+  border-radius:11px;background:#FCFBF9;font-size:17px;animation:fadeUp .3s ease}
+.done-row .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.done-row .v{font-weight:620;font-variant-numeric:tabular-nums;white-space:nowrap}
+.done-row .f{color:var(--ink3);white-space:nowrap;font-size:16px}
+.pill{font-size:15px;border-radius:999px;padding:5px 13px;white-space:nowrap;font-weight:600}
+.pill.yes{background:var(--good-soft);color:var(--good)}
+.pill.no{background:#F1EFEA;color:var(--ink3)}
+
+/* stage 4 */
+.human{background:#14304F;color:#EAF0F7;border:0;border-radius:var(--r);padding:44px 46px;
+  margin-bottom:24px;box-shadow:var(--shadow);opacity:.36;transition:opacity .5s,transform .5s;
+  transform:translateY(6px)}
+.human.on{opacity:1;transform:none}
+.human .tag{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#8FB3DA;font-weight:700}
+.human h2{font-size:36px;font-weight:650;letter-spacing:-.025em;margin:12px 0 22px}
+.human blockquote{font-size:23px;line-height:1.55;color:#D3E1F1;border-left:3px solid #4C7CB0;
+  padding-left:24px;max-width:930px;margin-bottom:32px}
+.h-stats{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:44px;align-items:end;
+  padding:26px 0;border-top:1px solid #2A4A6E;
+  border-bottom:1px solid #2A4A6E;margin-bottom:28px}
+.h-stat .n{font-size:52px;font-weight:680;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.h-stat .k{font-size:16px;color:#9DBDE0;margin-top:8px}
+.h-files{display:grid;grid-template-columns:1fr 1fr;gap:14px 34px;align-items:start}
+.h-files>*{min-width:0}
+.h-item{border:1px solid #2A4A6E;border-radius:11px;padding:18px 20px;background:#183963;min-width:0;overflow:hidden}
+.h-item .ti{font-size:16px;color:#BFD4EA;margin-bottom:11px;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap}
+.h-item .fl{display:flex;align-items:center;gap:11px;font-size:16px;padding:4px 0;color:#EAF0F7;min-width:0}
+.h-item .fl>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h-item .fl .sz{margin-left:auto;color:#9DBDE0;font-variant-numeric:tabular-nums}
+
+/* stage 5 */
+.next{background:#F1EFEA;border:1px dashed #CCC8BE;border-radius:var(--r);padding:36px 38px;
+  margin-bottom:24px;opacity:.36;transition:opacity .5s,transform .5s;transform:translateY(6px)}
+.next.on{opacity:1;transform:none}
+.next .tag{display:inline-block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
+  font-weight:700;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:6px 15px}
+.next h2{font-size:29px;font-weight:650;letter-spacing:-.02em;margin:16px 0 20px}
+.next ol{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:15px}
+.next li{counter-increment:n;display:flex;gap:16px;font-size:20px;color:var(--ink2);align-items:flex-start}
+.next li::before{content:counter(n);width:30px;height:30px;border-radius:50%;background:#DFDBD2;
+  color:var(--ink2);font-size:15px;font-weight:700;display:flex;align-items:center;
+  justify-content:center;flex:none;margin-top:2px}
+
+/* summary */
+.sum{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);
+  padding:38px 40px;opacity:.36;transition:opacity .5s,transform .5s;transform:translateY(6px)}
+.sum.on{opacity:1;transform:none}
+.sum h2{font-size:29px;font-weight:650;letter-spacing:-.02em;margin-bottom:28px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 24px;margin-bottom:32px}
+.num .n{font-size:60px;font-weight:680;letter-spacing:-.035em;line-height:1;font-variant-numeric:tabular-nums}
+.num .k{font-size:17px;color:var(--ink2);margin-top:9px;line-height:1.35}
+.num.g .n{color:var(--good)}
+.num.a .n{color:var(--accent)}
+.times{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:28px;border-top:1px solid var(--line)}
+.time{border-radius:12px;padding:22px 24px;background:#FCFBF9;border:1px solid var(--line)}
+.time.hi{background:var(--accent-soft);border-color:#C3D6EE}
+.time .k{font-size:16px;color:var(--ink2)}
+.time .v{font-size:38px;font-weight:670;letter-spacing:-.025em;margin-top:6px}
+.time.hi .v{color:var(--accent)}
+.time .s{font-size:15px;color:var(--ink3);margin-top:6px}
+
+.notice{background:#FBF0DC;border:1px solid #E9D6AE;color:#7A4B00;border-radius:12px;
+  padding:18px 22px;font-size:19px;margin-bottom:24px;display:none}
+.notice.on{display:block}
+.foot{color:var(--ink3);font-size:16px;text-align:center;padding:38px 0 10px}
+@media(max-width:1200px){
+  .ctrl-grid{grid-template-columns:1fr 1fr}
+  .kv{grid-template-columns:repeat(2,1fr)}
+  .nums{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-in">
+    <div class="brand">Goodwill Construction <span>· Tender Discovery</span></div>
+    <div class="status" id="status">Ready.</div>
+    <div class="mode-pill" id="modePill"><span class="mode-dot"></span><span id="modeText">Replay</span></div>
+    <div class="badge">
+      <div class="tick">✓</div>
+      <div>
+        <div class="lbl">CAPTCHAs solved</div>
+        <div class="val" id="capVal">0</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="controls">
+    <div class="ctrl-grid">
+      <div class="field">
+        <label for="selValue">Minimum tender value</label>
+        <select id="selValue"></select>
+      </div>
+      <div class="field">
+        <label for="selDays">Minimum days before closing</label>
+        <select id="selDays"></select>
+      </div>
+      <div class="field">
+        <span class="legend">Work categories</span>
+        <div class="chips" id="cats"></div>
+      </div>
+    </div>
+    <div class="ctrl-foot">
+      <div class="field" style="margin:0">
+        <span class="legend">Where we look</span>
+        <div class="chips" id="srcs"></div>
+      </div>
+      <div class="field" style="margin:0 0 0 auto">
+        <span class="legend">Mode</span>
+        <div class="seg">
+          <button id="btnReplay" class="on">Replay a recorded run</button>
+          <button id="btnLive">Read the portal now</button>
+        </div>
+      </div>
+      <button class="run" id="btnRun">Run</button>
+    </div>
+    <div class="hint" id="modeHint" style="margin-top:16px"></div>
+  </div>
+
+  <div class="notice" id="notice"></div>
+
+  <!-- STAGE 1 -->
+  <section class="stage" id="st1">
+    <div class="s-head">
+      <span class="s-num">STEP 1</span>
+      <h2 class="s-title">Watching the portals</h2>
+      <span class="s-sub" id="s1sub">No login. No code to enter.</span>
+    </div>
+    <div class="src-grid">
+      <div class="src" id="srcA">
+        <div>
+          <div class="src-name">Newly published</div>
+          <div class="src-sub">refreshes every 15 minutes</div>
+        </div>
+        <div>
+          <div class="src-n" id="nA">0</div>
+          <div class="src-tag" id="tagA">waiting</div>
+        </div>
+      </div>
+      <div class="src" id="srcB">
+        <div>
+          <div class="src-name">Closing today</div>
+          <div class="src-sub">the deadline list</div>
+        </div>
+        <div>
+          <div class="src-n" id="nB">0</div>
+          <div class="src-tag" id="tagB">waiting</div>
+        </div>
+      </div>
+      <div class="total">
+        <div class="k">Tenders read</div>
+        <div class="v" id="nTotal">0</div>
+        <div class="s" id="totalSub">&nbsp;</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGE 2 -->
+  <section class="stage" id="st2">
+    <div class="s-head">
+      <span class="s-num">STEP 2</span>
+      <h2 class="s-title">Applying Goodwill's rules</h2>
+      <span class="s-sub" id="s2sub">Nothing downloaded yet.</span>
+    </div>
+    <div class="f-grid">
+      <div>
+        <div class="remain"><span class="n" id="remainN">0</span><span class="t">tenders still in</span></div>
+        <div class="dots" id="dots"></div>
+      </div>
+      <div>
+        <ul class="tally" id="tally"></ul>
+      </div>
+    </div>
+    <div class="ticker" id="ticker"></div>
+    <div class="kept-line" id="keptLine" style="display:none"></div>
+  </section>
+
+  <!-- STAGE 3 -->
+  <section class="stage" id="st3">
+    <div class="s-head">
+      <span class="s-num">STEP 3</span>
+      <h2 class="s-title">Reading each tender</h2>
+      <span class="s-sub" id="s3sub">Still no code to enter.</span>
+    </div>
+    <div id="spotWrap"></div>
+    <div class="donelist" id="doneList"></div>
+  </section>
+
+  <!-- STAGE 4 -->
+  <section class="human" id="st4">
+    <div class="tag">Step 4 · the human step</div>
+    <h2>Someone on your team enters one code</h2>
+    <blockquote>These tenders need their documents downloaded. The portal asks for a code
+      here, on purpose, to confirm a person is present. One of your team enters it.
+      Everything before this point and everything after it runs by itself.</blockquote>
+    <div class="h-stats">
+      <div class="h-stat"><div class="n" id="gCount">0</div><div class="k">tenders waiting at the gate</div></div>
+      <div class="h-stat"><div class="n" id="gFiles">0</div><div class="k">documents behind it</div></div>
+      <div class="h-stat"><div class="n" id="gMins">0</div><div class="k" id="gMinsK">minutes of a person's time</div></div>
+      <div class="h-stat" style="text-align:right"><div class="k" id="gSize"></div></div>
+    </div>
+    <div class="h-files" id="gFilesList"></div>
+  </section>
+
+  <!-- STAGE 5 -->
+  <section class="next" id="st5">
+    <span class="tag">Not built yet · next phase</span>
+    <h2>What happens after the download</h2>
+    <ol>
+      <li>Read every file inside the tender package.</li>
+      <li>Match each requirement against Goodwill's own records.</li>
+      <li>Produce a report showing what matches and what is missing, with a link to the exact page.</li>
+    </ol>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="sum" id="st6">
+    <h2>What just happened</h2>
+    <div class="nums">
+      <div class="num"><div class="n" id="uRead">0</div><div class="k">tenders read from the portals</div></div>
+      <div class="num"><div class="n" id="uOut">0</div><div class="k">set aside without opening</div></div>
+      <div class="num a"><div class="n" id="uWorth">0</div><div class="k">worth opening</div></div>
+      <div class="num a"><div class="n" id="uRec">0</div><div class="k">full records pulled out</div></div>
+      <div class="num"><div class="n" id="uMust">0</div><div class="k">codes a person must enter</div></div>
+      <div class="num g"><div class="n" id="uAvoid">0</div><div class="k">codes avoided by filtering first</div></div>
+    </div>
+    <div class="times">
+      <div class="time hi"><div class="k">This run took</div><div class="v" id="uTime">—</div>
+        <div class="s" id="uTimeSub"></div></div>
+      <div class="time"><div class="k">The same work by hand today</div><div class="v" id="uManual">—</div>
+        <div class="s">Estimated at 2 minutes per tender to open and read.</div></div>
+    </div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!=null)n.textContent=x; return n; };
+const S = { cfg:null, mode:'replay', es:null, running:false, dots:[], perm:[], dropped:0, done:[] };
+
+/* ---------- number that climbs ---------- */
+function climb(node, to, ms){
+  const from = parseInt((node.dataset.v||'0'),10) || 0;
+  node.dataset.v = to;
+  if (from === to){ node.textContent = to.toLocaleString('en-IN'); return; }
+  const t0 = performance.now(); ms = ms || 420;
+  (function step(now){
+    const p = Math.min(1,(now-t0)/ms), e = 1-Math.pow(1-p,3);
+    node.textContent = Math.round(from+(to-from)*e).toLocaleString('en-IN');
+    if(p<1) requestAnimationFrame(step);
+  })(t0);
+}
+const setStatus = t => $('#status').textContent = t;
+
+/* ---------- controls ---------- */
+async function boot(){
+  S.cfg = await (await fetch('/api/config')).json();
+  const v = $('#selValue');
+  S.cfg.values.forEach(o => v.appendChild(new Option(o.label, o.value)));
+  v.value = String(S.cfg.defaults.min_value_inr);
+  const d = $('#selDays');
+  S.cfg.days.forEach(o => d.appendChild(new Option(o.label, o.value)));
+  d.value = String(S.cfg.defaults.min_days_to_close);
+
+  S.cfg.categories.forEach(c => $('#cats').appendChild(chip(c.id, c.label, true)));
+  S.cfg.sources.forEach(s => $('#srcs').appendChild(chip(s.id, s.label, true)));
+
+  $('#btnReplay').onclick = () => setMode('replay');
+  $('#btnLive').onclick   = () => setMode('live');
+  $('#btnRun').onclick    = run;
+  if(!S.cfg.has_snapshot){ setMode('live'); $('#btnReplay').disabled = true; }
+  setMode(S.mode);
+  // open the page with ?auto=1 to start a run on load - handy for a clean take
+  if(new URLSearchParams(location.search).get('auto')) setTimeout(run, 600);
+}
+function chip(id, label, on){
+  const l = el('label','chip'+(on?' on':'')); l.dataset.id = id;
+  const i = el('input'); i.type='checkbox'; i.checked=on;
+  i.onchange = () => l.classList.toggle('on', i.checked);
+  l.appendChild(i); l.appendChild(el('span','box')); l.appendChild(el('span',null,label));
+  return l;
+}
+const picked = sel => Array.from(document.querySelectorAll(sel+' .chip'))
+  .filter(c => c.querySelector('input').checked).map(c => c.dataset.id);
+
+function setMode(m){
+  S.mode = m;
+  $('#btnReplay').classList.toggle('on', m==='replay');
+  $('#btnLive').classList.toggle('on', m==='live');
+  $('#modePill').classList.toggle('live', m==='live');
+  if(m==='replay'){
+    $('#modeText').textContent = 'Replay';
+    $('#modeHint').textContent = S.cfg.default_snapshot_label
+      ? 'Replaying a real run recorded on ' + S.cfg.default_snapshot_label
+        + '. Every tender shown was genuinely read from the portal that day.'
+      : 'No recorded run available yet.';
+  } else {
+    $('#modeText').textContent = 'Live';
+    $('#modeHint').textContent = 'Reading the portal now, in real time. Takes a little under two minutes.';
+  }
+}
+
+/* ---------- run ---------- */
+function reset(){
+  ['st1','st2','st3','st4','st5','st6'].forEach(i => {
+    const n = $('#'+i); n.classList.remove('on','done');
+  });
+  $('#notice').classList.remove('on');
+  ['nA','nB','nTotal','remainN','uRead','uOut','uWorth','uRec','uMust','uAvoid',
+   'gCount','gFiles','gMins']
+    .forEach(i => { const n=$('#'+i); n.dataset.v=0; n.textContent='0'; });
+  $('#capVal').textContent = '0';
+  $('#tagA').textContent = 'waiting'; $('#tagB').textContent = 'waiting';
+  $('#srcA').classList.remove('busy'); $('#srcB').classList.remove('busy');
+  $('#totalSub').innerHTML='&nbsp;';
+  $('#dots').innerHTML=''; $('#tally').innerHTML=''; $('#ticker').innerHTML='';
+  $('#spotWrap').innerHTML=''; $('#doneList').innerHTML=''; $('#gFilesList').innerHTML='';
+  $('#keptLine').style.display='none';
+  $('#uTime').textContent='—'; $('#uManual').textContent='—'; $('#uTimeSub').textContent='';
+  $('#gSize').textContent=''; $('#foot').textContent='';
+  S.dots=[]; S.perm=[]; S.dropped=0; S.done=[];
+}
+function run(){
+  if(S.running && S.es){ S.es.close(); }
+  reset();
+  S.running = true; $('#btnRun').disabled = true; $('#btnRun').textContent = 'Running…';
+  const settings = {
+    min_value_inr: parseInt($('#selValue').value,10),
+    min_days_to_close: parseInt($('#selDays').value,10),
+    categories: picked('#cats'),
+    sources: picked('#srcs')
+  };
+  const q = '/api/run?mode='+S.mode+'&settings='+encodeURIComponent(JSON.stringify(settings));
+  const es = new EventSource(q); S.es = es;
+  es.onmessage = e => { try{ handle(JSON.parse(e.data)); }catch(err){} };
+  es.onerror = () => { if(S.running){ finish(); } };
+}
+function finish(){
+  S.running=false; if(S.es){ S.es.close(); S.es=null; }
+  $('#btnRun').disabled=false; $('#btnRun').textContent='Run again';
+}
+function activate(id){
+  const n = $('#'+id); n.classList.add('on');
+  const y = n.getBoundingClientRect().top + window.scrollY - 96;
+  window.scrollTo({top:y, behavior:'smooth'});
+}
+function calm(msg){ const n=$('#notice'); n.textContent=msg; n.classList.add('on');
+  n.scrollIntoView({behavior:'smooth',block:'center'}); }
+
+/* ---------- events ---------- */
+function handle(e){
+  switch(e.type){
+
+  case 'run_start': {
+    const on = e.settings.sources;
+    $('#srcA').classList.toggle('off', !on.includes('live_feed'));
+    $('#srcB').classList.toggle('off', !on.includes('closing_today'));
+    if(!on.includes('live_feed')) $('#tagA').textContent='not being watched';
+    if(!on.includes('closing_today')) $('#tagB').textContent='not being watched';
+    setStatus(S.mode==='live' ? 'Opening the portal…' : 'Replaying a recorded run…');
+    break; }
+
+  case 'stage':
+    if(e.stage===1) activate('st1');
+    if(e.stage===2) activate('st2');
+    if(e.stage===3) activate('st3');
+    if(e.stage===4){ $('#st3').classList.add('done'); activate('st4'); }
+    if(e.stage===5) activate('st5');
+    if(e.stage===6) activate('st6');
+    break;
+
+  /* stage 1 */
+  case 'source_start':
+    if(e.source==='live_feed'){ $('#srcA').classList.add('busy'); $('#tagA').textContent='reading…';
+      setStatus('Reading the newly-published list'); }
+    else { $('#srcB').classList.add('busy'); $('#tagB').textContent='reading…';
+      setStatus('Reading the deadline list'); }
+    break;
+  case 'page_read': {
+    if(e.source==='live_feed'){ climb($('#nA'), e.running_total, 300); }
+    else { climb($('#nB'), e.running_total, 320);
+      $('#tagB').textContent = 'page ' + e.page;
+      setStatus('Reading the deadline list — page ' + e.page); }
+    const a = parseInt($('#nA').dataset.v||0,10), b = parseInt($('#nB').dataset.v||0,10);
+    climb($('#nTotal'), a+b, 320);
+    break; }
+  case 'source_done':
+    if(e.source==='live_feed'){ $('#srcA').classList.remove('busy'); $('#tagA').textContent='read'; }
+    else { $('#srcB').classList.remove('busy'); $('#tagB').textContent='read'; }
+    break;
+  case 'discovery_done':
+    climb($('#nTotal'), e.unique, 380);
+    $('#totalSub').textContent = 'Every one read without a code.';
+    $('#st1').classList.add('done');
+    setStatus(e.unique.toLocaleString('en-IN') + ' tenders read. No code needed.');
+    break;
+
+  /* stage 2 */
+  case 'filter_start': {
+    const wrap = $('#dots'); wrap.innerHTML=''; S.dots=[];
+    const n = Math.min(e.total, 420);
+    for(let i=0;i<n;i++){ const d=el('span','dot'); wrap.appendChild(d); S.dots.push(d); }
+    let step = 97; while(n%step===0 && step>1) step--;
+    S.perm = []; for(let k=0;k<n;k++) S.perm.push((k*step)%n);
+    S.dropped = 0;
+    climb($('#remainN'), e.total, 300);
+    const t = $('#tally'); t.innerHTML='';
+    [['deadline','too close to the deadline'],
+     ['category',"outside Goodwill's work categories"],
+     ['notworks','not a works tender']].forEach(([k,label])=>{
+      const li=el('li'); li.id='ty-'+k; li.className='zero';
+      const sw=el('span','sw'); sw.style.background=
+        k==='deadline'?'#C9C5BD':k==='category'?'#D6CEC1':'#CFCBD6';
+      li.appendChild(sw); li.appendChild(el('span','rn',label));
+      li.appendChild(el('span','rc','0')); t.appendChild(li);
+    });
+    setStatus('Applying Goodwill’s rules');
+    break; }
+  case 'filter_drop': {
+    const i = S.perm[S.dropped % Math.max(1,S.perm.length)];
+    const d = S.dots[i];
+    if(d && !d.classList.contains('d')) d.className = 'dot d r-'+e.reason;
+    S.dropped++;
+    climb($('#remainN'), e.remaining, 160);
+    const row = $('#ty-'+e.reason);
+    if(row){ row.classList.remove('zero');
+      row.querySelector('.rc').textContent = (e.tally[e.reason]||0).toLocaleString('en-IN'); }
+    const tk = $('#ticker');
+    const r = el('div','tick-row');
+    r.appendChild(el('span','tt', e.title.length>62 ? e.title.slice(0,62)+'…' : e.title));
+    r.appendChild(el('span','tr', e.reason_text));
+    tk.insertBefore(r, tk.firstChild);
+    while(tk.children.length>5) tk.removeChild(tk.lastChild);
+    break; }
+  case 'filter_done': {
+    climb($('#remainN'), e.kept, 300);
+    const k=$('#keptLine'); k.style.display='block';
+    k.textContent = e.kept.toLocaleString('en-IN') + ' tenders match what Goodwill actually builds. '
+      + e.dropped.toLocaleString('en-IN') + ' set aside.';
+    $('#st2').classList.add('done');
+    setStatus(e.kept.toLocaleString('en-IN') + ' worth a closer look');
+    break; }
+
+  /* stage 3 */
+  case 'detail_start':
+    $('#s3sub').textContent = e.capped
+      ? 'Opening ' + e.count + ' of ' + e.survivors + ' in this run · still no code to enter'
+      : 'Opening all ' + e.count + ' · still no code to enter';
+    if(e.count === 0){
+      $('#s3sub').textContent = 'Nothing to open with these settings';
+      const b = el('div','spot');
+      b.style.borderColor = '#E4E2DC'; b.style.minHeight = '0';
+      b.appendChild(el('h3', null,
+        'No tender matched these settings, so there was nothing to open. '
+        + 'Widen the work categories or lower the minimum days before closing, then run again.'));
+      $('#spotWrap').appendChild(b);
+    }
+    break;
+  case 'detail_open': {
+    const s = el('div','spot');
+    const o = el('div','opening'); o.appendChild(el('span','spin'));
+    o.appendChild(el('span',null,'Opening tender '+e.index+' of '+e.of));
+    s.appendChild(o); s.appendChild(el('h3', null, e.title));
+    $('#spotWrap').innerHTML=''; $('#spotWrap').appendChild(s);
+    setStatus('Opening tender '+e.index+' of '+e.of);
+    activate('st3');
+    break; }
+  case 'detail_record': {
+    const r = e.record, s = $('#spotWrap').firstChild;
+    if(!s) break;
+    s.querySelector('.opening').innerHTML = '<span>Pulled out the details</span>';
+    const kv = el('div','kv'); let i=0;
+    const add = (k,v,big) => { const c=el('div','rev'); c.style.animationDelay=(i*70)+'ms'; i++;
+      c.appendChild(el('div','k',k)); c.appendChild(el('div','v'+(big?' big':''),v||'Not published'));
+      kv.appendChild(c); };
+    add('Tender ID', r.tender_id);
+    add('Value', r.value, true);
+    add('Closing', r.closes);
+    add('Earnest money', r.emd);
+    add('Tender fee', r.fee);
+    add('Time to bid', r.days_phrase);
+    add('Category', r.category);
+    add('Location', r.location);
+    add('Work period', r.period);
+    const dep = el('div','rev'); dep.style.animationDelay=(i*70)+'ms';
+    dep.style.gridColumn='1 / -1';
+    dep.appendChild(el('div','k','Department'));
+    dep.appendChild(el('div','v', r.department));
+    kv.appendChild(dep);
+    s.appendChild(kv);
+    if(r.captcha_on_page){
+      calm('This tender\u2019s page asked for a code, so its details were not read. '
+         + 'Nothing was solved or sent anywhere.');
+    }
+    if(r.documents.length){
+      const f = el('div','files rev'); f.style.animationDelay=((i+1)*70)+'ms';
+      f.appendChild(el('div','k','Documents attached ('+r.documents.length+')'));
+      r.documents.forEach(d => {
+        const row = el('div','file');
+        const ext = (d.name.split('.').pop()||'').toUpperCase().slice(0,4);
+        row.appendChild(el('span','ic', ext));
+        row.appendChild(el('span',null,d.name));
+        row.appendChild(el('span','sz', d.size));
+        f.appendChild(row);
+      });
+      s.appendChild(f);
+    }
+    break; }
+  case 'detail_verdict': {
+    const s = $('#spotWrap').firstChild; if(!s) break;
+    const v = el('div','verdict '+(e.shortlisted?'yes':'no'),
+      e.shortlisted ? '✓  Worth bidding — added to the shortlist'
+                    : '—  ' + (e.reason_text||'set aside'));
+    s.appendChild(v);
+    const t = s.querySelector('h3').textContent;
+    const kvv = s.querySelectorAll('.kv .v');
+    const row = el('div','done-row');
+    row.appendChild(el('span','t', t));
+    row.appendChild(el('span','v', kvv[1] ? kvv[1].textContent : ''));
+    const nf = s.querySelectorAll('.file').length;
+    row.appendChild(el('span','f', nf + (nf===1?' file':' files')));
+    row.appendChild(el('span','pill '+(e.shortlisted?'yes':'no'),
+      e.shortlisted?'Shortlisted':'Set aside'));
+    $('#doneList').appendChild(row);
+    break; }
+  case 'detail_error':
+    calm(e.message);
+    break;
+  case 'detail_done':
+    $('#capVal').textContent = '0';
+    setStatus(e.shortlisted + ' tenders worth bidding on');
+    break;
+
+  /* stage 4 */
+  case 'gate': {
+    climb($('#gCount'), e.count, 500);
+    climb($('#gFiles'), e.files, 500);
+    climb($('#gMins'), e.minutes, 500);
+    $('#gMinsK').textContent = e.minutes===1 ? 'minute of a person’s time' : 'minutes of a person’s time';
+    $('#gSize').textContent = e.total_size ? e.total_size + ' of documents' : '';
+    const wrap = $('#gFilesList'); wrap.innerHTML='';
+    e.items.slice(0,6).forEach(it => {
+      const b = el('div','h-item');
+      b.appendChild(el('div','ti', it.title));
+      (it.documents.length?it.documents:[{name:'No document list published',size:''}])
+        .forEach(d => { const f=el('div','fl'); f.appendChild(el('span',null,d.name));
+          f.appendChild(el('span','sz', d.size||'')); b.appendChild(f); });
+      wrap.appendChild(b);
+    });
+    if(e.count===0){
+      wrap.appendChild(el('div','h-item','Nothing reached the gate with these settings. '
+        + 'Lower the minimum value and run again.'));
+    }
+    setStatus('Handing over to a person');
+    break; }
+
+  /* summary */
+  case 'summary': {
+    climb($('#uRead'), e.read, 700); climb($('#uOut'), e.filtered_out, 700);
+    climb($('#uWorth'), e.worth_opening, 700); climb($('#uRec'), e.extracted, 700);
+    climb($('#uMust'), e.captchas_for_person, 700); climb($('#uAvoid'), e.captchas_avoided, 700);
+    const secs = (S.mode==='replay' && e.recorded_seconds) ? e.recorded_seconds : e.seconds;
+    const m = Math.floor(secs/60), sc = secs%60;
+    $('#uTime').textContent = m ? m+' min '+sc+' sec' : sc+' seconds';
+    if(S.mode==='live'){
+      $('.time.hi .k').textContent = 'This run took';
+      $('#uTimeSub').textContent = 'Measured on this live run.';
+    } else {
+      $('.time.hi .k').textContent = 'The recorded run took';
+      $('#uTimeSub').textContent = 'Measured on ' + (S.cfg.default_snapshot_label||'the recorded run')
+        + ', reading the portal for real.';
+    }
+    const mins = e.read*2, hrs = mins/60;
+    $('#uManual').textContent = hrs>=1.5 ? ('about '+Math.round(hrs)+' hours')
+      : (hrs>=0.6 ? 'about an hour' : ('about '+Math.round(mins)+' minutes'));
+    $('#capVal').textContent = '0';
+    setStatus('Done. No codes solved.');
+    break; }
+
+  case 'run_done':
+    $('#foot').textContent = 'No code was solved, bypassed, or sent anywhere. '
+      + 'The portal was only read, never written to.';
+    finish();
+    break;
+
+  case 'captcha_stop':
+    calm('The portal asked for a code on a page this run uses, so the run stopped there. '
+       + 'Nothing was solved or sent anywhere.');
+    finish(); break;
+  case 'run_error':
+    calm(e.message); finish(); break;
+  case 'stream_end':
+    finish(); break;
+  }
+}
+boot();
+</script>
+</body>
+</html>
